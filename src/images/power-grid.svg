@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 10; }
+    .src { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; rx: 10; }
+    .out { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; rx: 10; }
+    .t { font-size: 17px; fill: #1f2937; }
+    .s { font-size: 13px; fill: #374151; }
+    .a { stroke: #374151; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151" />
+    </marker>
+  </defs>
+
+  <text x="490" y="32" class="t" text-anchor="middle">مسیر سادهٔ انتقال توان الکتریکی</text>
+
+  <rect x="30" y="80" width="130" height="75" class="src"/>
+  <text x="95" y="110" class="t" text-anchor="middle">نیروگاه</text>
+  <text x="95" y="132" class="s" text-anchor="middle">تولید</text>
+
+  <rect x="210" y="80" width="140" height="75" class="box"/>
+  <text x="280" y="110" class="t" text-anchor="middle">افزاینده</text>
+  <text x="280" y="132" class="s" text-anchor="middle">ولتاژ بالا</text>
+
+  <rect x="400" y="80" width="160" height="75" class="box"/>
+  <text x="480" y="110" class="t" text-anchor="middle">خط انتقال</text>
+  <text x="480" y="132" class="s" text-anchor="middle">فشار قوی</text>
+
+  <rect x="610" y="80" width="140" height="75" class="box"/>
+  <text x="680" y="110" class="t" text-anchor="middle">پست کاهنده</text>
+  <text x="680" y="132" class="s" text-anchor="middle">توزیع</text>
+
+  <rect x="800" y="80" width="140" height="75" class="out"/>
+  <text x="870" y="110" class="t" text-anchor="middle">مصرف‌کننده</text>
+  <text x="870" y="132" class="s" text-anchor="middle">خانه/صنعت</text>
+
+  <path d="M160 118 L210 118" class="a"/>
+  <path d="M350 118 L400 118" class="a"/>
+  <path d="M560 118 L610 118" class="a"/>
+  <path d="M750 118 L800 118" class="a"/>
+
+  <text x="490" y="200" class="s" text-anchor="middle">هدف انتقال با ولتاژ بالا: کاهش جریان و کاهش تلفات I²R</text>
+</svg>

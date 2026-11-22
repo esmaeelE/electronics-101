@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .op { stroke: #1565c0; stroke-width: 3; fill: #e3f2fd; }
+    .res { stroke: #ef6c00; stroke-width: 3; fill: #fff3e0; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="410" y="34" class="t" text-anchor="middle">تقویت‌کنندهٔ وارونگر با Op-Amp</text>
+
+  <!-- Op-amp triangle -->
+  <polygon points="360,90 360,230 520,160" class="op"/>
+  <text x="385" y="145" class="s">-</text>
+  <text x="385" y="185" class="s">+</text>
+  <text x="450" y="165" class="s" text-anchor="middle">Op-Amp</text>
+
+  <!-- Non-inverting to ground -->
+  <path d="M360 190 L320 190 L320 235" class="wire"/>
+  <path d="M305 235 L335 235" class="wire"/>
+  <path d="M310 242 L330 242" class="wire"/>
+  <path d="M315 249 L325 249" class="wire"/>
+
+  <!-- Input Rin -->
+  <text x="60" y="130" class="s">Vin</text>
+  <path d="M90 125 L150 125" class="wire"/>
+  <rect x="150" y="105" width="90" height="40" class="res"/>
+  <text x="195" y="130" class="s" text-anchor="middle">Rin</text>
+  <path d="M240 125 L360 125" class="wire"/>
+
+  <!-- Feedback Rf -->
+  <path d="M300 125 L300 65 L560 65 L560 160" class="wire"/>
+  <rect x="390" y="45" width="90" height="40" class="res"/>
+  <text x="435" y="70" class="s" text-anchor="middle">Rf</text>
+
+  <!-- Output -->
+  <path d="M520 160 L650 160" class="wire"/>
+  <circle cx="650" cy="160" r="4" fill="#1f2937"/>
+  <text x="670" y="165" class="s">Vout</text>
+
+  <text x="410" y="275" class="s" text-anchor="middle">Gain = Vout/Vin = -Rf / Rin</text>
+</svg>

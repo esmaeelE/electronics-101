@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .res { stroke: #ef6c00; stroke-width: 3; fill: #fff3e0; }
+    .led { stroke: #1565c0; stroke-width: 3; fill: #e3f2fd; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="350" y="34" class="t" text-anchor="middle">مدار سادهٔ LED با مقاومت سری</text>
+
+  <text x="70" y="115" class="s">+5V</text>
+  <path d="M110 110 L170 110" class="wire"/>
+  <rect x="170" y="90" width="90" height="40" class="res"/>
+  <text x="215" y="115" class="s" text-anchor="middle">R</text>
+  <path d="M260 110 L360 110" class="wire"/>
+
+  <!-- LED -->
+  <polygon points="360,90 360,130 400,110" class="led"/>
+  <path d="M400 90 L400 130" class="wire"/>
+  <path d="M410 92 L425 77" class="wire"/>
+  <path d="M418 100 L433 85" class="wire"/>
+  <path d="M420 74 L425 77 L422 82" class="wire"/>
+  <path d="M428 82 L433 85 L430 90" class="wire"/>
+  <path d="M400 110 L520 110" class="wire"/>
+  <path d="M520 110 L520 170 L110 170 L110 110" class="wire"/>
+  <text x="120" y="175" class="s">GND</text>
+
+  <text x="350" y="215" class="s" text-anchor="middle">R = (Vsupply - VLED) / I</text>
+</svg>

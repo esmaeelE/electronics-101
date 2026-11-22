@@ -1,0 +1,12 @@
+# mdBook generated output
+/book/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Obsidian user-specific workspace state
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json

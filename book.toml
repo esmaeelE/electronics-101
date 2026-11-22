@@ -1,0 +1,19 @@
+[book]
+title = "الکترونیک ۱۰۱"
+authors = ["Esmaeel"]
+description = "کتاب الکترونیک عمومی — از الکتریسیته تا مهندسی سیستم‌های نهفته"
+language = "fa"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "ayu"
+additional-css = ["src/style.css"]
+no-section-label = false
+
+[output.html.fold]
+enable = true
+level = 1

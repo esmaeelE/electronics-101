@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 10; }
+    .src { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; rx: 10; }
+    .out { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; rx: 10; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+    .a { stroke: #374151; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151" />
+    </marker>
+  </defs>
+
+  <rect x="30" y="70" width="130" height="70" class="src"/>
+  <text x="95" y="100" class="t" text-anchor="middle">AC شهری</text>
+  <text x="95" y="122" class="s" text-anchor="middle">220V</text>
+
+  <rect x="200" y="70" width="150" height="70" class="box"/>
+  <text x="275" y="100" class="t" text-anchor="middle">ترانسفورماتور</text>
+  <text x="275" y="122" class="s" text-anchor="middle">کاهنده</text>
+
+  <rect x="390" y="70" width="130" height="70" class="box"/>
+  <text x="455" y="100" class="t" text-anchor="middle">یکسوساز</text>
+  <text x="455" y="122" class="s" text-anchor="middle">پل دیود</text>
+
+  <rect x="560" y="70" width="130" height="70" class="box"/>
+  <text x="625" y="100" class="t" text-anchor="middle">فیلتر</text>
+  <text x="625" y="122" class="s" text-anchor="middle">خازن</text>
+
+  <rect x="730" y="70" width="130" height="70" class="box"/>
+  <text x="795" y="100" class="t" text-anchor="middle">رگولاتور</text>
+  <text x="795" y="122" class="s" text-anchor="middle">تثبیت ولتاژ</text>
+
+  <rect x="890" y="70" width="60" height="70" class="out"/>
+  <text x="920" y="112" class="t" text-anchor="middle">DC</text>
+
+  <path d="M160 105 L200 105" class="a"/>
+  <path d="M350 105 L390 105" class="a"/>
+  <path d="M520 105 L560 105" class="a"/>
+  <path d="M690 105 L730 105" class="a"/>
+  <path d="M860 105 L890 105" class="a"/>
+</svg>

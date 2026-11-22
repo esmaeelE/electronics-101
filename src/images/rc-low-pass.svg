@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .box { stroke: #1565c0; stroke-width: 3; fill: #e3f2fd; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+
+  <text x="380" y="35" class="t" text-anchor="middle">فیلتر RC پایین‌گذر</text>
+
+  <!-- Input -->
+  <text x="60" y="110" class="s" text-anchor="middle">Vin</text>
+  <path d="M80 105 L170 105" class="wire"/>
+  <path d="M80 185 L520 185" class="wire"/>
+  <circle cx="80" cy="105" r="4" fill="#1f2937"/>
+  <circle cx="80" cy="185" r="4" fill="#1f2937"/>
+
+  <!-- Resistor -->
+  <rect x="170" y="85" width="120" height="40" class="box"/>
+  <text x="230" y="110" class="t" text-anchor="middle">R</text>
+
+  <!-- Wire to output node -->
+  <path d="M290 105 L520 105" class="wire"/>
+  <circle cx="400" cy="105" r="4" fill="#1f2937"/>
+  <circle cx="520" cy="105" r="4" fill="#1f2937"/>
+  <circle cx="520" cy="185" r="4" fill="#1f2937"/>
+
+  <!-- Capacitor -->
+  <path d="M400 105 L400 130" class="wire"/>
+  <path d="M385 130 L415 130" class="wire"/>
+  <path d="M385 145 L415 145" class="wire"/>
+  <path d="M400 145 L400 185" class="wire"/>
+  <text x="430" y="142" class="t">C</text>
+
+  <!-- Output -->
+  <text x="540" y="110" class="s" text-anchor="middle">Vout</text>
+
+  <!-- Formula -->
+  <text x="380" y="235" class="s" text-anchor="middle">fc = 1 / (2πRC) — فرکانس‌های پایین عبور می‌کنند</text>
+</svg>

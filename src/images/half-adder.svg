@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .gate { stroke: #1565c0; stroke-width: 3; fill: #e3f2fd; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="380" y="34" class="t" text-anchor="middle">Half Adder (جمع‌کنندهٔ نیمه)</text>
+
+  <!-- Inputs -->
+  <text x="45" y="100" class="t">A</text>
+  <text x="45" y="190" class="t">B</text>
+  <path d="M65 95 L250 95" class="wire"/>
+  <path d="M65 185 L250 185" class="wire"/>
+  <!-- Tap A to AND -->
+  <path d="M140 95 L140 205 L250 205" class="wire"/>
+  <!-- Tap B to XOR -->
+  <path d="M180 185 L180 115 L250 115" class="wire"/>
+
+  <!-- XOR gate -->
+  <path d="M250 75 C290 75,320 95,340 105 C320 115,290 135,250 135 C270 105,270 105,250 75 Z" class="gate"/>
+  <text x="285" y="110" class="s" text-anchor="middle">XOR</text>
+
+  <!-- AND gate -->
+  <path d="M250 165 L300 165 L300 225 L250 225 Z" class="gate"/>
+  <path d="M300 165 C340 165,340 225,300 225" class="gate"/>
+  <text x="292" y="200" class="s" text-anchor="middle">AND</text>
+
+  <!-- Outputs -->
+  <path d="M340 105 L520 105" class="wire"/>
+  <path d="M330 195 L520 195" class="wire"/>
+  <text x="540" y="110" class="t">Sum</text>
+  <text x="540" y="200" class="t">Carry</text>
+
+  <text x="380" y="255" class="s" text-anchor="middle">Sum = A XOR B ، Carry = A AND B</text>
+</svg>

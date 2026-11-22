@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .lp { stroke: #1565c0; stroke-width: 4; fill: none; }
+    .hp { stroke: #ef6c00; stroke-width: 4; fill: none; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="230" y="35" class="t" text-anchor="middle">پایین‌گذر (Low-Pass)</text>
+  <text x="690" y="35" class="t" text-anchor="middle">بالا‌گذر (High-Pass)</text>
+
+  <!-- Low-pass -->
+  <path d="M70 210 L390 210" class="axis"/>
+  <path d="M70 60 L70 210" class="axis"/>
+  <text x="45" y="80" class="s">Gain</text>
+  <text x="360" y="230" class="s">f</text>
+  <path d="M70 90 L210 90 C250 90,270 130,310 190 L390 190" class="lp"/>
+  <text x="250" y="225" class="s">fc</text>
+  <path d="M250 205 L250 215" class="axis"/>
+
+  <!-- High-pass -->
+  <path d="M530 210 L850 210" class="axis"/>
+  <path d="M530 60 L530 210" class="axis"/>
+  <text x="505" y="80" class="s">Gain</text>
+  <text x="820" y="230" class="s">f</text>
+  <path d="M530 190 L610 190 C650 130,670 90,710 90 L850 90" class="hp"/>
+  <text x="670" y="225" class="s">fc</text>
+  <path d="M670 205 L670 215" class="axis"/>
+</svg>
