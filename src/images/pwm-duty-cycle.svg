@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .sig { stroke: #1565c0; stroke-width: 4; fill: none; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="410" y="30" class="t" text-anchor="middle">PWM با Duty Cycle های متفاوت</text>
+  <text x="60" y="70" class="s">20%</text>
+  <path d="M110 80 L140 80 L140 55 L170 55 L170 80 L220 80 L220 55 L250 55 L250 80 L300 80 L300 55 L330 55 L330 80 L380 80 L380 55 L410 55 L410 80 L460 80 L460 55 L490 55 L490 80 L540 80 L540 55 L570 55 L570 80 L620 80 L620 55 L650 55 L650 80 L700 80" class="sig"/>
+
+  <text x="60" y="130" class="s">50%</text>
+  <path d="M110 140 L160 140 L160 115 L210 115 L210 140 L260 140 L260 115 L310 115 L310 140 L360 140 L360 115 L410 115 L410 140 L460 140 L460 115 L510 115 L510 140 L560 140 L560 115 L610 115 L610 140 L660 140 L660 115 L700 115" class="sig"/>
+
+  <text x="60" y="190" class="s">80%</text>
+  <path d="M110 200 L170 200 L170 175 L190 175 L190 200 L250 200 L250 175 L270 175 L270 200 L330 200 L330 175 L350 175 L350 200 L410 200 L410 175 L430 175 L430 200 L490 200 L490 175 L510 175 L510 200 L570 200 L570 175 L590 175 L590 200 L650 200 L650 175 L670 175 L670 200 L700 200" class="sig"/>
+</svg>
