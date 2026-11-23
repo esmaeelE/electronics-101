@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .ac { stroke: #ef6c00; stroke-width: 4; fill: none; }
+    .dc { stroke: #1565c0; stroke-width: 4; fill: none; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+  </style>
+  <text x="220" y="35" class="t" text-anchor="middle">ورودی AC</text>
+  <text x="680" y="35" class="t" text-anchor="middle">خروجی تمام‌موج</text>
+
+  <!-- AC -->
+  <path d="M60 140 L360 140" class="axis"/>
+  <path d="M60 60 L60 220" class="axis"/>
+  <path d="M60 140 C100 70,140 70,180 140 C220 210,260 210,300 140 C320 105,340 105,360 140" class="ac"/>
+
+  <!-- Rectified -->
+  <path d="M520 170 L820 170" class="axis"/>
+  <path d="M520 60 L520 220" class="axis"/>
+  <path d="M520 170 C560 100,600 100,640 170 C680 100,720 100,760 170 C780 135,800 135,820 170" class="dc"/>
+  <text x="680" y="235" class="s" text-anchor="middle">پس از پل دیود (قبل از فیلتر کامل)</text>
+</svg>
