@@ -35,4 +35,28 @@
 | نورتون | Norton | معادل‌سازی شبکهٔ خطی با منبع جریان و مقاومت موازی |
 | فلیپ‌فلاپ | Flip-Flop | عنصر ترتیبی برای ذخیرهٔ یک بیت |
 | رجیستر | Register | مجموعه‌ای از فلیپ‌فلاپ‌ها برای ذخیرهٔ چند بیت |
+| امپدانس | Impedance | opposition کلی در برابر جریان AC؛ شامل مقاومت و راکتانس |
+| راکتانس | Reactance | بخش وابسته به فرکانس امپدانس در خازن/سلف |
+| ریپل | Ripple | نوسان باقی‌مانده روی ولتاژ DC پس از یکسوسازی |
+| دی‌کوپلینگ | Decoupling | کاهش نویز تغذیه با خازن نزدیک IC |
+| بوت‌لودر | Bootloader | برنامهٔ راه‌انداز برای فلش/به‌روزرسانی فریمور |
+| واچ‌داگ | Watchdog Timer | تایمر بازیابی سیستم در صورت قفل نرم‌افزاری |
+| ایزولاسیون | Isolation | جداسازی الکتریکی برای ایمنی یا کاهش نویز |
+| هیسترزیس | Hysteresis | اختلاف آستانهٔ بالا/پایین برای جلوگیری از چترینگ |
+| EMC/EMI | Electromagnetic Compatibility/Interference | سازگاری/تداخل الکترومغناطیسی |
+| BOM | Bill of Materials | فهرست قطعات مورد نیاز برای ساخت |
+| ESD | Electrostatic Discharge | تخلیهٔ الکترواستاتیک که می‌تواند به قطعات آسیب بزند |
+| EMI | Electromagnetic Interference | تداخل الکترومغناطیسی |
+| RTOS | Real-Time Operating System | سیستم‌عامل بلادرنگ برای زمان‌بندی taskها |
+| DMA | Direct Memory Access | انتقال داده بدون اشغال CPU |
+| Boot/Brownout | Boot/Brownout Reset | راه‌اندازی/ریست در ولتاژ پایین |
+| RSSI | Received Signal Strength Indicator | شاخص قدرت سیگنال دریافتی |
+| UPS | Uninterruptible Power Supply | منبع تغذیهٔ بدون وقفه |
+| TVS | Transient Voltage Suppressor | قطعهٔ حفاظت در برابر اضافه‌ولتاژ گذرا |
+| BOM Rev | BOM Revision | نسخهٔ فهرست قطعات |
+| Arc Flash | Arc Flash | قوس الکتریکی خطرناک در سیستم‌های توان |
+| LDO | Low Dropout Regulator | رگولاتور خطی با افت ولتاژ کم |
+| MOV | Metal Oxide Varistor | وریستور برای حفاظت surge |
+| Tri-state | Tri-state Buffer | خروجی با سه حالت: HIGH/LOW/Hi-Z |
+| Snubber | Snubber | مدار جذب گذرا برای محافظت سوئیچ/بار |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |

@@ -80,3 +80,62 @@ c ≈ 3 × 10^8 m/s
 ```text
 Gain = -Rf / Rin
 ```
+
+## توان و انرژی
+
+```text
+P = V × I
+E = P × t
+Wh = V × Ah
+```
+
+## فرکانس و زمان
+
+```text
+f = 1 / T
+T = 1 / f
+ω = 2πf
+```
+
+## تقسیم ولتاژ/جریان
+
+```text
+Vout = Vin × R2 / (R1 + R2)
+Ix = Itotal × (Req / Rx)    (موازی)
+```
+
+## ADC
+
+```text
+V_step = V_ref / 2^N
+Digital = round(Vin / V_step)
+```
+
+## dB
+
+```text
+dBv = 20 × log10(Vout/Vin)
+dBp = 10 × log10(Pout/Pin)
+```
+
+## توان AC
+
+```text
+P = Vrms × Irms × cos(φ)
+S = Vrms × Irms
+Q = Vrms × Irms × sin(φ)
+```
+
+## تبدیل سطح منطقی/زمان‌بندی
+
+```text
+Duty% = (Ton / T) × 100
+f_PWM = 1 / T_PWM
+```
+
+## افت ولتاژ خط
+
+```text
+V_drop = I × R
+P_loss = I² × R
+```
