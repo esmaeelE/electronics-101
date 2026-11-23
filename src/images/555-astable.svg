@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .ic { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .r { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; }
+    .c { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">شماتیک سادهٔ 555 Astable (چشمک‌زن)</text>
+
+  <rect x="360" y="90" width="200" height="170" class="ic" rx="8"/>
+  <text x="460" y="120" class="s" text-anchor="middle" font-weight="700">NE555</text>
+  <text x="375" y="150" class="s">7 DIS</text>
+  <text x="375" y="175" class="s">6 THR</text>
+  <text x="375" y="200" class="s">2 TRIG</text>
+  <text x="375" y="235" class="s">1 GND</text>
+  <text x="525" y="150" class="s" text-anchor="end">8 VCC</text>
+  <text x="525" y="175" class="s" text-anchor="end">4 RST</text>
+  <text x="525" y="200" class="s" text-anchor="end">3 OUT</text>
+  <text x="525" y="235" class="s" text-anchor="end">5 CTRL</text>
+
+  <!-- VCC rail -->
+  <path d="M560 145 L640 145 L640 60 L160 60 L160 145 L360 145" class="w"/>
+  <text x="400" y="55" class="s">VCC (5-15V)</text>
+
+  <!-- R1 R2 -->
+  <rect x="190" y="110" width="40" height="70" class="r"/>
+  <text x="210" y="150" class="s" text-anchor="middle">R1</text>
+  <rect x="190" y="200" width="40" height="70" class="r"/>
+  <text x="210" y="240" class="s" text-anchor="middle">R2</text>
+  <path d="M210 145 L210 110" class="w"/>
+  <path d="M210 180 L210 200" class="w"/>
+  <path d="M210 270 L210 290 L320 290 L320 195 L360 195" class="w"/>
+  <path d="M210 180 L320 180 L320 170 L360 170" class="w"/>
+  <path d="M320 195 L320 220 L360 220" class="w"/>
+  <path d="M210 270 L210 180" class="w" stroke-dasharray="4 4" opacity="0"/>
+
+  <!-- capacitor -->
+  <path d="M320 290 L320 320" class="w"/>
+  <path d="M305 320 L335 320" class="w"/>
+  <path d="M305 328 L335 328" class="w"/>
+  <path d="M320 328 L320 340 L460 340 L460 260" class="w"/>
+  <text x="345" y="330" class="s">C1</text>
+
+  <!-- GND -->
+  <path d="M360 230 L330 230 L330 340" class="w"/>
+  <path d="M440 340 L480 340" class="w"/>
+  <path d="M450 340 L450 350 M455 345 L455 350 M460 348 L460 350" class="w"/>
+
+  <!-- output LED -->
+  <path d="M560 195 L660 195" class="w"/>
+  <rect x="660" y="180" width="60" height="30" class="r"/>
+  <text x="690" y="200" class="s" text-anchor="middle">R3</text>
+  <path d="M720 195 L770 195" class="w"/>
+  <path d="M770 185 L770 205 L790 195 Z" class="w" fill="#fff3e0"/>
+  <path d="M790 185 L790 205" class="w"/>
+  <path d="M790 195 L820 195 L820 340 L460 340" class="w"/>
+  <text x="780" y="175" class="s" text-anchor="middle">LED</text>
+
+  <!-- reset/ctrl notes -->
+  <path d="M560 170 L590 170 L590 145" class="w"/>
+  <path d="M560 230 L590 230 L590 250 L640 250" class="w"/>
+  <rect x="640" y="238" width="55" height="24" class="c"/>
+  <text x="667" y="254" class="s" text-anchor="middle">10nF</text>
+  <path d="M695 250 L720 250 L720 340" class="w"/>
+
+  <text x="460" y="32" class="t" text-anchor="middle" opacity="0"> </text>
+</svg>

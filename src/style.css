@@ -127,3 +127,43 @@ table {
     font-variant-numeric: tabular-nums;
 }
 
+/* ===== images and figures ===== */
+.content main img,
+.content main svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.content main p > img {
+    display: block;
+    margin: 1em auto;
+}
+
+/* ===== details/summary (exercise hints) ===== */
+details {
+    margin: 0.8em 0 1.2em;
+    padding: 0.6em 0.9em;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #f8fbff;
+}
+
+details > summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #1565c0;
+}
+
+.ayu details,
+.coal details,
+.navy details {
+    background: #223245;
+    border-color: #3b4a5a;
+}
+
+.ayu details > summary,
+.coal details > summary,
+.navy details > summary {
+    color: #90caf9;
+}
+

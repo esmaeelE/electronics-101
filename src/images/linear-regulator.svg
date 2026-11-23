@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .p { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 6; }
+    .g { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; rx: 6; }
+    .o { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; rx: 6; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">شماتیک سادهٔ منبع تغذیهٔ خطی 5V</text>
+
+  <!-- AC/DC input -->
+  <rect x="40" y="130" width="110" height="60" class="o"/>
+  <text x="95" y="155" class="s" text-anchor="middle">ورودی DC</text>
+  <text x="95" y="175" class="s" text-anchor="middle">7-12V</text>
+
+  <!-- bridge -->
+  <rect x="190" y="120" width="110" height="80" class="p"/>
+  <text x="245" y="150" class="s" text-anchor="middle">پل دیود</text>
+  <text x="245" y="170" class="s" text-anchor="middle">Bridge</text>
+
+  <!-- capacitor -->
+  <path d="M340 160 L390 160" class="w"/>
+  <path d="M390 130 L390 190" class="w"/>
+  <path d="M400 130 L400 190" class="w"/>
+  <path d="M400 160 L450 160" class="w"/>
+  <text x="395" y="120" class="s" text-anchor="middle">C1</text>
+  <text x="395" y="210" class="s" text-anchor="middle">1000µF</text>
+
+  <!-- regulator -->
+  <rect x="450" y="120" width="130" height="80" class="g"/>
+  <text x="515" y="150" class="s" text-anchor="middle">7805</text>
+  <text x="515" y="170" class="s" text-anchor="middle">Regulator</text>
+  <text x="460" y="115" class="s">IN</text>
+  <text x="560" y="115" class="s">OUT</text>
+  <text x="510" y="215" class="s">GND</text>
+
+  <!-- output caps -->
+  <path d="M580 160 L640 160" class="w"/>
+  <path d="M640 140 L640 180" class="w"/>
+  <path d="M648 140 L648 180" class="w"/>
+  <path d="M648 160 L700 160" class="w"/>
+  <text x="644" y="130" class="s" text-anchor="middle">C2</text>
+  <text x="644" y="198" class="s" text-anchor="middle">100nF</text>
+
+  <!-- output -->
+  <rect x="700" y="130" width="120" height="60" class="o"/>
+  <text x="760" y="155" class="s" text-anchor="middle">خروجی</text>
+  <text x="760" y="175" class="s" text-anchor="middle">+5V DC</text>
+
+  <!-- wires top -->
+  <path d="M150 160 L190 160" class="w"/>
+  <path d="M300 160 L340 160" class="w"/>
+
+  <!-- ground rail -->
+  <path d="M95 190 L95 260 L760 260 L760 190" class="w"/>
+  <path d="M245 200 L245 260" class="w"/>
+  <path d="M395 190 L395 260" class="w"/>
+  <path d="M515 200 L515 260" class="w"/>
+  <path d="M644 180 L644 260" class="w"/>
+  <path d="M420 260 L420 275 M425 265 L425 275 M430 270 L430 275" class="w"/>
+  <text x="760" y="275" class="s" text-anchor="middle">GND مشترک</text>
+
+  <text x="460" y="305" class="s" text-anchor="middle">برای ورودی AC، قبل از پل دیود از ترانسفورماتور ایزوله استفاده کنید؛ C1 ریپل را کاهش می‌دهد.</text>
+</svg>
