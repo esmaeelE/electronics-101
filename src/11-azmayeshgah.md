@@ -93,7 +93,7 @@
 
 - **Absolute Maximum Ratings** — حدهای مجاز؛ عبور از آن‌ها ممکن است قطعه را خراب کند.
 - **Electrical Characteristics** — ولتاژ کاری، جریان، تلرانس، دما.
-- **Pinout/Package** — نام پایه‌ها و بستهٔ فیزیکی.
+- **Pinout/Package** — نام پایه‌ها و بستهٔ فیزیکی (مثلاً DIP برای breadboard، SMD برای PCB فشرده).
 - **Typical Application** — مدار نمونهٔ پیشنهادی سازنده.
 - **Thermal/Power** — توان تلفاتی و نیاز به خنک‌کاری.
 
