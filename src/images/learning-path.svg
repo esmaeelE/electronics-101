@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 10; }
+    .b2 { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; rx: 10; }
+    .b3 { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; rx: 10; }
+    .a { stroke: #546e7a; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#546e7a" />
+    </marker>
+  </defs>
+  <text x="460" y="36" class="t" text-anchor="middle">مسیر یادگیری الکترونیک ۱۰۱</text>
+
+  <rect x="30" y="90" width="150" height="70" class="b"/>
+  <text x="105" y="120" class="s" text-anchor="middle">مفاهیم پایه</text>
+  <text x="105" y="142" class="s" text-anchor="middle">ولتاژ/جریان/قانون‌ها</text>
+
+  <rect x="215" y="90" width="150" height="70" class="b"/>
+  <text x="290" y="120" class="s" text-anchor="middle">قطعات</text>
+  <text x="290" y="142" class="s" text-anchor="middle">R/C/L/دیود/ترانزیستور</text>
+
+  <rect x="400" y="90" width="150" height="70" class="b2"/>
+  <text x="475" y="120" class="s" text-anchor="middle">دیجیتال</text>
+  <text x="475" y="142" class="s" text-anchor="middle">گیت/منطق/ADC</text>
+
+  <rect x="585" y="90" width="150" height="70" class="b2"/>
+  <text x="660" y="120" class="s" text-anchor="middle">سیستم نهفته</text>
+  <text x="660" y="142" class="s" text-anchor="middle">MCU/پروتکل/RTOS</text>
+
+  <rect x="770" y="90" width="120" height="70" class="b3"/>
+  <text x="830" y="120" class="s" text-anchor="middle">عملی</text>
+  <text x="830" y="142" class="s" text-anchor="middle">آزمایشگاه/پروژه</text>
+
+  <path d="M180 125 L215 125" class="a"/>
+  <path d="M365 125 L400 125" class="a"/>
+  <path d="M550 125 L585 125" class="a"/>
+  <path d="M735 125 L770 125" class="a"/>
+
+  <text x="460" y="220" class="s" text-anchor="middle">هر مرحله بر پایهٔ مرحلهٔ قبل ساخته می‌شود؛ تمرین و اندازه‌گیری در تمام مسیر لازم است.</text>
+</svg>

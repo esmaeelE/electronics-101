@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .h { font-size: 16px; fill: #1f2937; font-weight: 700; }
+    .box { stroke: #c62828; stroke-width: 2.2; fill: #ffebee; rx: 10; }
+    .box2 { stroke: #2e7d32; stroke-width: 2.2; fill: #e8f5e9; rx: 10; }
+    .icon { fill: #c62828; font-size: 20px; font-weight: 700; }
+    .ok { fill: #2e7d32; font-size: 18px; font-weight: 700; }
+  </style>
+  <text x="460" y="36" class="t" text-anchor="middle">چک‌لیست ایمنی قبل از کار</text>
+
+  <rect x="40" y="70" width="400" height="210" class="box"/>
+  <text x="240" y="100" class="h" text-anchor="middle">خطرات رایج</text>
+  <text x="70" y="135" class="icon">!</text><text x="95" y="135" class="s">شوک الکتریکی و ولتاژهای خطرناک</text>
+  <text x="70" y="165" class="icon">!</text><text x="95" y="165" class="s">اتصال کوتاه، جرقه و آتش‌سوزی</text>
+  <text x="70" y="195" class="icon">!</text><text x="95" y="195" class="s">گرمای قطعات، هویه و سوختگی</text>
+  <text x="70" y="225" class="icon">!</text><text x="95" y="225" class="s">خازن/باتری شارژشده و انرژی ذخیره‌شده</text>
+  <text x="70" y="255" class="icon">!</text><text x="95" y="255" class="s">پرش قطعه یا پاشش مواد در لحیم‌کاری</text>
+
+  <rect x="480" y="70" width="400" height="210" class="box2"/>
+  <text x="680" y="100" class="h" text-anchor="middle">اقدامات ایمن</text>
+  <text x="510" y="135" class="ok">✓</text><text x="535" y="135" class="s">قطع برق و تخلیهٔ خازن قبل از دستکاری</text>
+  <text x="510" y="165" class="ok">✓</text><text x="535" y="165" class="s">استفاده از ابزار سالم و PPE مناسب</text>
+  <text x="510" y="195" class="ok">✓</text><text x="535" y="195" class="s">بررسی قطبیت، ولتاژ و جریان قبل از توان دادن</text>
+  <text x="510" y="225" class="ok">✓</text><text x="535" y="225" class="s">تهویه، مدیریت کابل و فضای کار مرتب</text>
+  <text x="510" y="255" class="ok">✓</text><text x="535" y="255" class="s">در برق شهر/فشار قوی فقط با صلاحیت کار کنید</text>
+</svg>

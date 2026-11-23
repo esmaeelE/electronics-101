@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .c { font-size: 13px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; rx: 10; }
+    .g { stroke: #2e7d32; stroke-width: 2.2; fill: #e8f5e9; rx: 10; }
+    .o { stroke: #ef6c00; stroke-width: 2.2; fill: #fff3e0; rx: 10; }
+    .p { stroke: #6a1b9a; stroke-width: 2.2; fill: #f3e5f5; rx: 10; }
+  </style>
+  <text x="460" y="36" class="t" text-anchor="middle">نقشهٔ دسته‌بندی واژه‌نامه</text>
+
+  <rect x="40" y="75" width="190" height="170" class="b"/>
+  <text x="135" y="102" class="s" text-anchor="middle" font-weight="700">پایهٔ مدار</text>
+  <text x="135" y="130" class="c" text-anchor="middle">ولتاژ، جریان، مقاومت</text>
+  <text x="135" y="152" class="c" text-anchor="middle">توان، زمین، گره</text>
+  <text x="135" y="174" class="c" text-anchor="middle">KCL/KVL، اهم</text>
+
+  <rect x="255" y="75" width="190" height="170" class="g"/>
+  <text x="350" y="102" class="s" text-anchor="middle" font-weight="700">قطعات</text>
+  <text x="350" y="130" class="c" text-anchor="middle">خازن، سلف، دیود</text>
+  <text x="350" y="152" class="c" text-anchor="middle">MOSFET، BJT</text>
+  <text x="350" y="174" class="c" text-anchor="middle">Op-Amp، رگولاتور</text>
+
+  <rect x="470" y="75" width="190" height="170" class="o"/>
+  <text x="565" y="102" class="s" text-anchor="middle" font-weight="700">دیجیتال/نهفته</text>
+  <text x="565" y="130" class="c" text-anchor="middle">PWM، ADC، تایمر</text>
+  <text x="565" y="152" class="c" text-anchor="middle">UART/SPI/I2C</text>
+  <text x="565" y="174" class="c" text-anchor="middle">ISR، Firmware</text>
+
+  <rect x="685" y="75" width="195" height="170" class="p"/>
+  <text x="782" y="102" class="s" text-anchor="middle" font-weight="700">توان/مخابرات</text>
+  <text x="782" y="130" class="c" text-anchor="middle">RMS، PF، EMI</text>
+  <text x="782" y="152" class="c" text-anchor="middle">SNR، مدولاسیون</text>
+  <text x="782" y="174" class="c" text-anchor="middle">SMPS، ایزولاسیون</text>
+</svg>

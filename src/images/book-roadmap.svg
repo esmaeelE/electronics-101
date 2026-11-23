@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .done { stroke: #2e7d32; stroke-width: 2.2; fill: #e8f5e9; rx: 8; }
+    .next { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; rx: 8; }
+    .later { stroke: #ef6c00; stroke-width: 2.2; fill: #fff3e0; rx: 8; }
+  </style>
+  <text x="460" y="36" class="t" text-anchor="middle">نقشهٔ راه توسعهٔ کتاب</text>
+
+  <rect x="40" y="80" width="250" height="170" class="done"/>
+  <text x="165" y="108" class="s" text-anchor="middle" font-weight="700">انجام‌شده</text>
+  <text x="60" y="138" class="s">• ساختار فصل‌ها و SUMMARY</text>
+  <text x="60" y="162" class="s">• محتوای اصلی و ضمیمه‌ها</text>
+  <text x="60" y="186" class="s">• دیاگرام‌های SVG</text>
+  <text x="60" y="210" class="s">• CI/Deploy و مستندات ریپو</text>
+
+  <rect x="335" y="80" width="250" height="170" class="next"/>
+  <text x="460" y="108" class="s" text-anchor="middle" font-weight="700">در حال بهبود</text>
+  <text x="355" y="138" class="s">• مثال‌های بیشتر و تمرین</text>
+  <text x="355" y="162" class="s">• بازبینی فنی و دقت</text>
+  <text x="355" y="186" class="s">• بهبود دیاگرام‌ها</text>
+  <text x="355" y="210" class="s">• بررسی لینک و RTL</text>
+
+  <rect x="630" y="80" width="250" height="170" class="later"/>
+  <text x="755" y="108" class="s" text-anchor="middle" font-weight="700">گام‌های بعدی</text>
+  <text x="650" y="138" class="s">• پاسخ‌نامه/راهنمای تمرین</text>
+  <text x="650" y="162" class="s">• شبیه‌سازی‌های آماده</text>
+  <text x="650" y="186" class="s">• نسخه‌بندی و انتشار</text>
+  <text x="650" y="210" class="s">• بازخورد خوانندگان</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .box { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; rx: 8; }
+    .dec { stroke: #ef6c00; stroke-width: 2.2; fill: #fff3e0; }
+    .ok { stroke: #2e7d32; stroke-width: 2.2; fill: #e8f5e9; rx: 8; }
+    .a { stroke: #546e7a; stroke-width: 2.5; fill: none; marker-end: url(#ar); }
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#546e7a"/></marker></defs>
+  <text x="460" y="34" class="t" text-anchor="middle">روند عیب‌یابی مدار</text>
+
+  <rect x="380" y="55" width="160" height="44" class="box"/>
+  <text x="460" y="82" class="s" text-anchor="middle">مشاهدهٔ علائم</text>
+
+  <rect x="380" y="125" width="160" height="44" class="box"/>
+  <text x="460" y="152" class="s" text-anchor="middle">بررسی ایمنی/تغذیه</text>
+
+  <polygon points="460,195 540,235 460,275 380,235" class="dec"/>
+  <text x="460" y="239" class="s" text-anchor="middle">مشکل تکرار می‌شود؟</text>
+
+  <rect x="610" y="213" width="170" height="44" class="box"/>
+  <text x="695" y="240" class="s" text-anchor="middle">ثبت شرایط و داده</text>
+
+  <rect x="140" y="213" width="170" height="44" class="box"/>
+  <text x="225" y="240" class="s" text-anchor="middle">ایزوله کردن بخش‌ها</text>
+
+  <rect x="140" y="290" width="170" height="44" class="box"/>
+  <text x="225" y="317" class="s" text-anchor="middle">اندازه‌گیری هدفمند</text>
+
+  <rect x="380" y="290" width="160" height="44" class="ok"/>
+  <text x="460" y="317" class="s" text-anchor="middle">رفع و تأیید مجدد</text>
+
+  <path d="M460 99 L460 125" class="a"/>
+  <path d="M460 169 L460 195" class="a"/>
+  <path d="M540 235 L610 235" class="a"/>
+  <path d="M380 235 L310 235" class="a"/>
+  <path d="M225 257 L225 290" class="a"/>
+  <path d="M310 312 L380 312" class="a"/>
+  <path d="M695 257 L695 312 L540 312" class="a"/>
+
+  <text x="575" y="225" class="s" text-anchor="middle">خیر</text>
+  <text x="345" y="225" class="s" text-anchor="middle">بله</text>
+</svg>
