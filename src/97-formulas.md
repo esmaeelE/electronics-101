@@ -139,3 +139,10 @@ f_PWM = 1 / T_PWM
 V_drop = I × R
 P_loss = I² × R
 ```
+
+## انرژی خازن/سلف
+
+```text
+E_C = 1/2 × C × V²
+E_L = 1/2 × L × I²
+```

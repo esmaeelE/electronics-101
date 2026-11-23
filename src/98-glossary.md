@@ -59,4 +59,6 @@
 | MOV | Metal Oxide Varistor | وریستور برای حفاظت surge |
 | Tri-state | Tri-state Buffer | خروجی با سه حالت: HIGH/LOW/Hi-Z |
 | Snubber | Snubber | مدار جذب گذرا برای محافظت سوئیچ/بار |
+| PFC | Power Factor Correction | اصلاح ضریب توان |
+| Alias | Aliasing | خطای ناشی از نمونه‌برداری ناکافی |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |
