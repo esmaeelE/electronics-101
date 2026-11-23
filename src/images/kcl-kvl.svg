@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .node { fill: #1565c0; }
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 8; }
+    .t { font-size: 18px; fill: #1f2937; }
+    .s { font-size: 14px; fill: #374151; }
+    .a { stroke: #374151; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151" />
+    </marker>
+  </defs>
+
+  <text x="220" y="35" class="t" text-anchor="middle">KCL (گره)</text>
+  <text x="680" y="35" class="t" text-anchor="middle">KVL (حلقه)</text>
+
+  <!-- KCL -->
+  <circle cx="220" cy="150" r="8" class="node"/>
+  <path d="M90 150 L212 150" class="a"/>
+  <path d="M220 60 L220 142" class="a"/>
+  <path d="M228 150 L350 150" class="a"/>
+  <path d="M220 158 L220 240" class="a"/>
+  <text x="120" y="135" class="s">I1</text>
+  <text x="235" y="95" class="s">I2</text>
+  <text x="300" y="135" class="s">I3</text>
+  <text x="235" y="215" class="s">I4</text>
+  <text x="220" y="275" class="s" text-anchor="middle">I1 + I2 = I3 + I4</text>
+
+  <!-- KVL -->
+  <rect x="560" y="80" width="240" height="140" class="box"/>
+  <text x="680" y="110" class="s" text-anchor="middle">حلقهٔ بسته</text>
+  <text x="590" y="155" class="s">+V1</text>
+  <text x="740" y="155" class="s">-V2</text>
+  <text x="665" y="200" class="s">-V3</text>
+  <text x="680" y="275" class="s" text-anchor="middle">V1 - V2 - V3 = 0</text>
+</svg>
