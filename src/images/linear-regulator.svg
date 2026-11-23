@@ -9,57 +9,47 @@
   </style>
   <text x="460" y="34" class="t" text-anchor="middle">شماتیک سادهٔ منبع تغذیهٔ خطی 5V</text>
 
-  <!-- AC/DC input -->
-  <rect x="40" y="130" width="110" height="60" class="o"/>
-  <text x="95" y="155" class="s" text-anchor="middle">ورودی DC</text>
-  <text x="95" y="175" class="s" text-anchor="middle">7-12V</text>
+  <rect x="30" y="130" width="110" height="60" class="o"/>
+  <text x="85" y="154" class="s" text-anchor="middle">ترانس/آداپتور</text>
+  <text x="85" y="174" class="s" text-anchor="middle">AC یا DC</text>
 
-  <!-- bridge -->
-  <rect x="190" y="120" width="110" height="80" class="p"/>
-  <text x="245" y="150" class="s" text-anchor="middle">پل دیود</text>
-  <text x="245" y="170" class="s" text-anchor="middle">Bridge</text>
+  <rect x="175" y="120" width="110" height="80" class="p"/>
+  <text x="230" y="150" class="s" text-anchor="middle">یکسوکننده</text>
+  <text x="230" y="170" class="s" text-anchor="middle">پل دیود</text>
 
-  <!-- capacitor -->
-  <path d="M340 160 L390 160" class="w"/>
-  <path d="M390 130 L390 190" class="w"/>
-  <path d="M400 130 L400 190" class="w"/>
-  <path d="M400 160 L450 160" class="w"/>
-  <text x="395" y="120" class="s" text-anchor="middle">C1</text>
-  <text x="395" y="210" class="s" text-anchor="middle">1000µF</text>
+  <path d="M140 160 L175 160" class="w"/>
+  <path d="M285 160 L335 160" class="w"/>
+  <path d="M335 130 L335 190" class="w"/>
+  <path d="M345 130 L345 190" class="w"/>
+  <path d="M345 160 L430 160" class="w"/>
+  <text x="340" y="120" class="s" text-anchor="middle">C1</text>
+  <text x="340" y="210" class="s" text-anchor="middle">1000µF</text>
 
-  <!-- regulator -->
-  <rect x="450" y="120" width="130" height="80" class="g"/>
-  <text x="515" y="150" class="s" text-anchor="middle">7805</text>
-  <text x="515" y="170" class="s" text-anchor="middle">Regulator</text>
-  <text x="460" y="115" class="s">IN</text>
-  <text x="560" y="115" class="s">OUT</text>
-  <text x="510" y="215" class="s">GND</text>
+  <rect x="430" y="120" width="130" height="80" class="g"/>
+  <text x="495" y="150" class="s" text-anchor="middle">7805</text>
+  <text x="495" y="170" class="s" text-anchor="middle">رگولاتور</text>
+  <text x="442" y="115" class="s">IN</text>
+  <text x="540" y="115" class="s">OUT</text>
+  <text x="490" y="215" class="s">GND</text>
 
-  <!-- output caps -->
-  <path d="M580 160 L640 160" class="w"/>
-  <path d="M640 140 L640 180" class="w"/>
-  <path d="M648 140 L648 180" class="w"/>
-  <path d="M648 160 L700 160" class="w"/>
-  <text x="644" y="130" class="s" text-anchor="middle">C2</text>
-  <text x="644" y="198" class="s" text-anchor="middle">100nF</text>
+  <path d="M560 160 L620 160" class="w"/>
+  <path d="M620 140 L620 180" class="w"/>
+  <path d="M628 140 L628 180" class="w"/>
+  <path d="M628 160 L700 160" class="w"/>
+  <text x="624" y="130" class="s" text-anchor="middle">C2</text>
+  <text x="624" y="198" class="s" text-anchor="middle">100nF</text>
 
-  <!-- output -->
   <rect x="700" y="130" width="120" height="60" class="o"/>
-  <text x="760" y="155" class="s" text-anchor="middle">خروجی</text>
+  <text x="760" y="155" class="s" text-anchor="middle">خروجی تنظیم‌شده</text>
   <text x="760" y="175" class="s" text-anchor="middle">+5V DC</text>
 
-  <!-- wires top -->
-  <path d="M150 160 L190 160" class="w"/>
-  <path d="M300 160 L340 160" class="w"/>
-
-  <!-- ground rail -->
-  <path d="M95 190 L95 260 L760 260 L760 190" class="w"/>
-  <path d="M245 200 L245 260" class="w"/>
-  <path d="M395 190 L395 260" class="w"/>
-  <path d="M515 200 L515 260" class="w"/>
-  <path d="M644 180 L644 260" class="w"/>
+  <path d="M85 190 L85 260 L760 260 L760 190" class="w"/>
+  <path d="M230 200 L230 260" class="w"/>
+  <path d="M340 190 L340 260" class="w"/>
+  <path d="M495 200 L495 260" class="w"/>
+  <path d="M624 180 L624 260" class="w"/>
   <path d="M420 260 L420 275 M425 265 L425 275 M430 270 L430 275" class="w"/>
   <text x="760" y="275" class="s" text-anchor="middle">GND مشترک</text>
 
-  <text x="460" y="305" class="s" text-anchor="middle">برای ورودی AC، قبل از پل دیود از ترانسفورماتور ایزوله استفاده کنید؛ C1 ریپل را کاهش می‌دهد.</text>
+  <text x="460" y="305" class="s" text-anchor="middle">در ورودی AC از ترانسفورماتور ایزوله استفاده کنید؛ C1 ریپل را کاهش می‌دهد و 7805 به هیت‌سینک نیاز دارد.</text>
 </svg>

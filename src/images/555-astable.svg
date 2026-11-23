@@ -34,7 +34,6 @@
   <path d="M210 270 L210 290 L320 290 L320 195 L360 195" class="w"/>
   <path d="M210 180 L320 180 L320 170 L360 170" class="w"/>
   <path d="M320 195 L320 220 L360 220" class="w"/>
-  <path d="M210 270 L210 180" class="w" stroke-dasharray="4 4" opacity="0"/>
 
   <!-- capacitor -->
   <path d="M320 290 L320 320" class="w"/>
