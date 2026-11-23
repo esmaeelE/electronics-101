@@ -14,10 +14,11 @@
 
 ```text
 A_v = Vout / Vin
-Gain_dB = 20 × log10(A_v)
+Gain_dB(voltage) = 20 × log10(A_v)
+Gain_dB(power)   = 10 × log10(Pout / Pin)
 ```
 
-مثال: اگر `A_v = 10`، بهره برابر `20 dB` است.
+مثال: اگر `A_v = 10`، بهره ولتاژ برابر `20 dB` است.
 
 ## Op-Amp (تقویت‌کنندهٔ عملیاتی)
 
