@@ -15,7 +15,7 @@
 
   <rect x="30" y="70" width="130" height="70" class="src"/>
   <text x="95" y="100" class="t" text-anchor="middle">AC شهری</text>
-  <text x="95" y="122" class="s" text-anchor="middle">220V</text>
+  <text x="95" y="122" class="s" text-anchor="middle">230V</text>
 
   <rect x="200" y="70" width="150" height="70" class="box"/>
   <text x="275" y="100" class="t" text-anchor="middle">ترانسفورماتور</text>

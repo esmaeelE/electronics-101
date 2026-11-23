@@ -110,7 +110,7 @@ Ix = Itotal × (Req / Rx)    (موازی)
 
 ```text
 V_step = V_ref / 2^N
-Digital = round(Vin / V_step)
+Code = floor(Vin / V_step)
 ```
 
 ## dB
