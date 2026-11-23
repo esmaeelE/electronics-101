@@ -37,3 +37,7 @@ mdbook build
 - قبل از ارسال، `mdbook build` یا `make build` را اجرا کنید.
 - در توضیح PR بنویسید چه چیزی تغییر کرده و چرا.
 - CI در GitHub Actions دستور `mdbook build` را روی push/PR اجرا می‌کند.
+
+## مجوز
+
+با ارسال مشارکت، موافقت می‌کنید که مشارکت شما تحت مجوز [GPL-3.0-or-later](./LICENSE) منتشر شود.

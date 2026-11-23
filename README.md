@@ -34,9 +34,10 @@ make build
 
 - `book.toml` — پیکربندی mdBook
 - `src/SUMMARY.md` — فهرست و ساختار فصل‌ها
-- `src/*.md` — محتوای فصل‌ها
+- `src/*.md` — محتوای فصل‌ها و ضمیمه‌ها
 - `src/style.css` — استایل سفارشی کتاب
-- `.obsidian/` — تنظیمات محلی/ویرایشی Obsidian (در صورت استفاده)
+- `CHANGELOG.md` — تاریخچهٔ تغییرات
+- `LICENSE` — مجوز GPL-3.0-or-later
 
 ## مشارکت
 
@@ -44,4 +45,4 @@ make build
 
 ## مجوز
 
-مجوز مخزن هنوز نهایی نشده است؛ وضعیت فعلی در فایل `LICENSE` درج شده است.
+این مخزن تحت مجوز **GNU General Public License v3.0 or later (GPL-3.0-or-later)** منتشر شده است. متن کامل مجوز در فایل [`LICENSE`](./LICENSE) قرار دارد.
