@@ -62,4 +62,5 @@
 | PFC | Power Factor Correction | اصلاح ضریب توان |
 | Alias | Aliasing | خطای ناشی از نمونه‌برداری ناکافی |
 | SOA | Safe Operating Area | ناحیهٔ عملکرد امن قطعهٔ توان |
+| THD | Total Harmonic Distortion | اعوجاج هارمونیک کل |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |
