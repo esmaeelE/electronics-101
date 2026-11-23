@@ -61,4 +61,5 @@
 | Snubber | Snubber | مدار جذب گذرا برای محافظت سوئیچ/بار |
 | PFC | Power Factor Correction | اصلاح ضریب توان |
 | Alias | Aliasing | خطای ناشی از نمونه‌برداری ناکافی |
+| SOA | Safe Operating Area | ناحیهٔ عملکرد امن قطعهٔ توان |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |
