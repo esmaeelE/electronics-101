@@ -65,4 +65,8 @@
 | Alias | Aliasing | خطای ناشی از نمونه‌برداری ناکافی |
 | SOA | Safe Operating Area | ناحیهٔ عملکرد امن قطعهٔ توان |
 | THD | Total Harmonic Distortion | اعوجاج هارمونیک کل |
+| ESR | Equivalent Series Resistance | مقاومت سری معادل خازن/باتری |
+| PSRR | Power Supply Rejection Ratio | نسبت حذف اغتشاش منبع تغذیه |
+| CMRR | Common-Mode Rejection Ratio | نسبت حذف سیگنال مشترک |
+| BOM Cost | BOM Cost | هزینهٔ قطعات فهرست ساخت |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |
