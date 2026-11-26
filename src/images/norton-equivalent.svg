@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">معادل نورتون</text>
+  <rect x="320" y="70" width="280" height="140" fill="#fafafa" stroke="#9ca3af"/>
+  <circle cx="390" cy="140" r="28" class="b"/><text x="390" y="145" class="s" text-anchor="middle">In</text>
+  <line x1="390" y1="112" x2="390" y2="70" class="w"/>
+  <line x1="390" y1="168" x2="390" y2="210" class="w"/>
+  <line x1="390" y1="70" x2="540" y2="70" class="w"/>
+  <line x1="390" y1="210" x2="540" y2="210" class="w"/>
+  <line x1="500" y1="70" x2="500" y2="105" class="w"/>
+  <rect x="485" y="105" width="30" height="60" class="b"/><text x="500" y="140" class="s" text-anchor="middle">Rn</text>
+  <line x1="500" y1="165" x2="500" y2="210" class="w"/>
+  <line x1="540" y1="70" x2="600" y2="70" class="w"/><line x1="540" y1="210" x2="600" y2="210" class="w"/>
+  <circle cx="600" cy="70" r="4" fill="#1f2937"/><circle cx="600" cy="210" r="4" fill="#1f2937"/>
+  <text x="620" y="75" class="s">A</text><text x="620" y="215" class="s">B</text>
+  <text x="460" y="235" class="s" text-anchor="middle">منبع جریان In موازی با مقاومت Rn؛ معادل تونن: In = Vth/Rth, Rn=Rth</text>
+</svg>
