@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .ic { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; rx: 8; }
+    .c { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">خازن‌های دی‌کوپلینگ نزدیک IC</text>
+
+  <rect x="390" y="90" width="140" height="100" class="ic"/>
+  <text x="460" y="130" class="s" text-anchor="middle" font-weight="700">IC / MCU</text>
+  <text x="405" y="160" class="s">VCC</text>
+  <text x="505" y="160" class="s" text-anchor="end">GND</text>
+
+  <!-- rails -->
+  <line x1="100" y1="70" x2="820" y2="70" class="w"/>
+  <line x1="100" y1="230" x2="820" y2="230" class="w"/>
+  <text x="80" y="75" class="s">VCC</text>
+  <text x="80" y="235" class="s">GND</text>
+
+  <!-- VCC/GND connections -->
+  <line x1="460" y1="90" x2="460" y2="70" class="w"/>
+  <line x1="460" y1="190" x2="460" y2="230" class="w"/>
+
+  <!-- 100nF -->
+  <line x1="300" y1="70" x2="300" y2="130" class="w"/>
+  <line x1="290" y1="130" x2="310" y2="130" class="w"/>
+  <line x1="290" y1="140" x2="310" y2="140" class="w"/>
+  <line x1="300" y1="140" x2="300" y2="230" class="w"/>
+  <text x="320" y="140" class="s">100nF</text>
+  <text x="300" y="255" class="s" text-anchor="middle">نزدیک پین</text>
+
+  <!-- bulk -->
+  <line x1="620" y1="70" x2="620" y2="125" class="w"/>
+  <line x1="610" y1="125" x2="630" y2="125" class="w"/>
+  <line x1="610" y1="138" x2="630" y2="138" class="w"/>
+  <line x1="620" y1="138" x2="620" y2="230" class="w"/>
+  <text x="640" y="136" class="s">10µF</text>
+  <text x="620" y="255" class="s" text-anchor="middle">بالک محلی</text>
+
+  <text x="460" y="270" class="s" text-anchor="middle">خازن کوچک نویز سریع را کاهش می‌دهد؛ خازن بالک تغییرات کندتر جریان را تامین می‌کند.</text>
+</svg>

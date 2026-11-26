@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 3; fill: none; }
+    .src { stroke: #ef6c00; stroke-width: 3; fill: #fff3e0; }
+    .r { stroke: #1565c0; stroke-width: 3; fill: #e3f2fd; }
+    .bad { stroke: #c62828; stroke-width: 3; fill: none; }
+  </style>
+  <text x="230" y="34" class="t" text-anchor="middle">مدار باز</text>
+  <text x="690" y="34" class="t" text-anchor="middle">اتصال کوتاه</text>
+
+  <!-- open -->
+  <rect x="80" y="120" width="60" height="50" class="src"/><text x="110" y="150" class="s" text-anchor="middle">V</text>
+  <path d="M110 120 L110 80 L300 80 L300 120" class="w"/>
+  <path d="M110 170 L110 220 L180 220" class="w"/>
+  <path d="M220 220 L300 220 L300 160" class="w"/>
+  <rect x="255" y="120" width="90" height="40" class="r"/><text x="300" y="145" class="s" text-anchor="middle">R</text>
+  <line x1="180" y1="210" x2="180" y2="230" class="w"/>
+  <line x1="220" y1="210" x2="220" y2="230" class="w"/>
+  <text x="200" y="245" class="s" text-anchor="middle">شکاف</text>
+  <text x="230" y="275" class="s" text-anchor="middle">جریان = 0</text>
+
+  <!-- short -->
+  <rect x="540" y="120" width="60" height="50" class="src"/><text x="570" y="150" class="s" text-anchor="middle">V</text>
+  <path d="M570 120 L570 80 L760 80 L760 120" class="w"/>
+  <path d="M570 170 L570 220 L760 220 L760 160" class="w"/>
+  <rect x="715" y="120" width="90" height="40" class="r"/><text x="760" y="145" class="s" text-anchor="middle">R</text>
+  <path d="M640 80 L640 220" class="bad"/>
+  <text x="640" y="245" class="s" text-anchor="middle" fill="#c62828">مسیر کم‌مقاومت</text>
+  <text x="690" y="275" class="s" text-anchor="middle">جریان می‌تواند بسیار زیاد شود</text>
+</svg>

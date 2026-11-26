@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .op { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .r { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">تقویت‌کنندهٔ غیروارونگر با Op-Amp</text>
+
+  <polygon points="420,100 420,240 560,170" class="op"/>
+  <text x="445" y="150" class="s">−</text>
+  <text x="445" y="200" class="s">+</text>
+  <text x="500" y="175" class="s" text-anchor="middle">Op-Amp</text>
+
+  <!-- input + -->
+  <line x1="300" y1="195" x2="420" y2="195" class="w"/>
+  <text x="270" y="200" class="s">Vin</text>
+
+  <!-- output -->
+  <line x1="560" y1="170" x2="720" y2="170" class="w"/>
+  <text x="730" y="175" class="s">Vout</text>
+
+  <!-- feedback Rf -->
+  <line x1="500" y1="170" x2="500" y2="80" class="w"/>
+  <line x1="500" y1="80" x2="360" y2="80" class="w"/>
+  <rect x="400" y="65" width="70" height="30" class="r"/>
+  <text x="435" y="85" class="s" text-anchor="middle">Rf</text>
+  <line x1="360" y1="80" x2="360" y2="145" class="w"/>
+  <line x1="360" y1="145" x2="420" y2="145" class="w"/>
+
+  <!-- Rin to ground -->
+  <rect x="325" y="145" width="35" height="60" class="r"/>
+  <text x="342" y="180" class="s" text-anchor="middle">Rin</text>
+  <line x1="342" y1="145" x2="360" y2="145" class="w"/>
+  <line x1="342" y1="205" x2="342" y2="250" class="w"/>
+  <line x1="325" y1="250" x2="360" y2="250" class="w"/>
+  <line x1="332" y1="257" x2="353" y2="257" class="w"/>
+  <line x1="338" y1="264" x2="347" y2="264" class="w"/>
+
+  <text x="460" y="295" class="s" text-anchor="middle">بهره: Gain = 1 + (Rf / Rin) — خروجی هم‌فاز با ورودی است.</text>
+</svg>

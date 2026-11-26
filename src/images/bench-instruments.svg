@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; rx: 10; }
+    .g { stroke: #2e7d32; stroke-width: 2.2; fill: #e8f5e9; rx: 10; }
+    .o { stroke: #ef6c00; stroke-width: 2.2; fill: #fff3e0; rx: 10; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">ابزارهای رومیزی آزمایشگاه الکترونیک</text>
+
+  <rect x="50" y="80" width="180" height="90" class="b"/>
+  <text x="140" y="110" class="s" text-anchor="middle" font-weight="700">منبع تغذیه DC</text>
+  <text x="140" y="135" class="s" text-anchor="middle">ولتاژ/جریان قابل تنظیم</text>
+  <text x="140" y="155" class="s" text-anchor="middle">محدودیت جریان</text>
+
+  <rect x="260" y="80" width="180" height="90" class="b"/>
+  <text x="350" y="110" class="s" text-anchor="middle" font-weight="700">مولتی‌متر</text>
+  <text x="350" y="135" class="s" text-anchor="middle">V / A / Ω / Continuity</text>
+  <text x="350" y="155" class="s" text-anchor="middle">اندازه‌گیری نقطه‌ای</text>
+
+  <rect x="470" y="80" width="180" height="90" class="g"/>
+  <text x="560" y="110" class="s" text-anchor="middle" font-weight="700">اسیلوسکوپ</text>
+  <text x="560" y="135" class="s" text-anchor="middle">شکل موج در زمان</text>
+  <text x="560" y="155" class="s" text-anchor="middle">فرکانس/ریپل/نویز</text>
+
+  <rect x="680" y="80" width="190" height="90" class="o"/>
+  <text x="775" y="110" class="s" text-anchor="middle" font-weight="700">لاجیک آنالایزر</text>
+  <text x="775" y="135" class="s" text-anchor="middle">سیگنال‌های دیجیتال</text>
+  <text x="775" y="155" class="s" text-anchor="middle">UART/SPI/I2C</text>
+
+  <text x="460" y="230" class="s" text-anchor="middle">انتخاب ابزار مناسب باعث اندازه‌گیری دقیق‌تر و دیباگ سریع‌تر می‌شود.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .raw { stroke: #ef6c00; stroke-width: 2; fill: none; }
+    .flt { stroke: #2e7d32; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">اثر خازن فیلتر بر ریپل</text>
+  <line x1="70" y1="190" x2="860" y2="190" class="axis"/>
+  <line x1="70" y1="40" x2="70" y2="210" class="axis"/>
+  <text x="45" y="195" class="s">0</text>
+  <text x="45" y="55" class="s">V</text>
+  <path d="M70 190 L100 80 L130 190 L160 80 L190 190 L220 80 L250 190 L280 80 L310 190 L340 80 L370 190 L400 80 L430 190 L460 80 L490 190 L520 80 L550 190 L580 80 L610 190 L640 80 L670 190 L700 80 L730 190 L760 80 L790 190 L820 80 L850 190" class="raw"/>
+  <path d="M100 80 L130 95 L160 80 L190 95 L220 80 L250 95 L280 80 L310 95 L340 80 L370 95 L400 80 L430 95 L460 80 L490 95 L520 80 L550 95 L580 80 L610 95 L640 80 L670 95 L700 80 L730 95 L760 80 L790 95 L820 80 L850 95" class="flt"/>
+  <line x1="650" y1="45" x2="680" y2="45" class="raw"/><text x="690" y="49" class="s">بعد از یکسوساز</text>
+  <line x1="650" y1="65" x2="680" y2="65" class="flt"/><text x="690" y="69" class="s">با خازن فیلتر</text>
+  <text x="460" y="235" class="s" text-anchor="middle">خازن بزرگ‌تر یا جریان بار کمتر → ریپل کمتر</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .g { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; }
+    .w { stroke: #1f2937; stroke-width: 2; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">نمادهای گیت‌های منطقی پایه</text>
+
+  <!-- AND -->
+  <path d="M70 70 L120 70 L120 130 L70 130 Z" class="g"/>
+  <path d="M120 70 A30 30 0 0 1 120 130" class="g"/>
+  <line x1="40" y1="85" x2="70" y2="85" class="w"/><line x1="40" y1="115" x2="70" y2="115" class="w"/><line x1="150" y1="100" x2="180" y2="100" class="w"/>
+  <text x="95" y="155" class="s" text-anchor="middle">AND</text>
+
+  <!-- OR -->
+  <path d="M240 70 Q270 100 240 130 Q290 130 320 100 Q290 70 240 70 Z" class="g"/>
+  <line x1="220" y1="85" x2="250" y2="85" class="w"/><line x1="220" y1="115" x2="250" y2="115" class="w"/><line x1="320" y1="100" x2="350" y2="100" class="w"/>
+  <text x="275" y="155" class="s" text-anchor="middle">OR</text>
+
+  <!-- NOT -->
+  <polygon points="420,70 470,100 420,130" class="g"/>
+  <circle cx="476" cy="100" r="6" class="g"/>
+  <line x1="390" y1="100" x2="420" y2="100" class="w"/><line x1="482" y1="100" x2="510" y2="100" class="w"/>
+  <text x="445" y="155" class="s" text-anchor="middle">NOT</text>
+
+  <!-- NAND -->
+  <path d="M580 70 L630 70 L630 130 L580 130 Z" class="g"/>
+  <path d="M630 70 A30 30 0 0 1 630 130" class="g"/>
+  <circle cx="666" cy="100" r="6" class="g"/>
+  <line x1="550" y1="85" x2="580" y2="85" class="w"/><line x1="550" y1="115" x2="580" y2="115" class="w"/><line x1="672" y1="100" x2="700" y2="100" class="w"/>
+  <text x="610" y="155" class="s" text-anchor="middle">NAND</text>
+
+  <!-- XOR -->
+  <path d="M760 70 Q790 100 760 130 Q810 130 840 100 Q810 70 760 70 Z" class="g"/>
+  <path d="M745 70 Q775 100 745 130" class="w"/>
+  <line x1="725" y1="85" x2="755" y2="85" class="w"/><line x1="725" y1="115" x2="755" y2="115" class="w"/><line x1="840" y1="100" x2="870" y2="100" class="w"/>
+  <text x="790" y="155" class="s" text-anchor="middle">XOR</text>
+
+  <text x="460" y="210" class="s" text-anchor="middle">خروجی هر گیت طبق جدول صحت آن تعیین می‌شود.</text>
+  <text x="460" y="235" class="s" text-anchor="middle">NAND و NOR گیت‌های جهانی هستند؛ می‌توان با آن‌ها سایر گیت‌ها را ساخت.</text>
+</svg>
