@@ -176,6 +176,8 @@ X_L = 2πfL
 
 ## ترکیب سری و موازی
 
+![خازن‌ها در سری و موازی](images/capacitor-series-parallel.svg)
+
 ### مقاومت
 
 ```text

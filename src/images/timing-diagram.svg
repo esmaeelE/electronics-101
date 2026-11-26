@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .sig { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .sig2 { stroke: #2e7d32; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">دیاگرام زمانی ساده</text>
+  <text x="60" y="90" class="s">CLK</text>
+  <path d="M120 100 L160 100 L160 70 L200 70 L200 100 L240 100 L240 70 L280 70 L280 100 L320 100 L320 70 L360 70 L360 100 L400 100 L400 70 L440 70 L440 100 L480 100 L480 70 L520 70 L520 100 L560 100 L560 70 L600 70 L600 100 L640 100" class="sig"/>
+  <text x="60" y="160" class="s">DATA</text>
+  <path d="M120 170 L200 170 L200 140 L360 140 L360 170 L520 170 L520 140 L640 140" class="sig2"/>
+  <line x1="200" y1="60" x2="200" y2="180" stroke="#ef6c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="360" y1="60" x2="360" y2="180" stroke="#ef6c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="460" y="220" class="s" text-anchor="middle">دیاگرام زمانی رابطهٔ سیگنال‌ها را نسبت به زمان و لبه‌های کلاک نشان می‌دهد.</text>
+</svg>
