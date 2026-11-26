@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .l1 { fill: #bbdefb; stroke: #1565c0; }
+    .l2 { fill: #c8e6c9; stroke: #2e7d32; }
+    .l3 { fill: #ffe0b2; stroke: #ef6c00; }
+    .l4 { fill: #e0e0e0; stroke: #6b7280; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">لایه‌های سادهٔ PCB دو لایه</text>
+  <rect x="250" y="70" width="420" height="30" class="l1"/><text x="680" y="90" class="s">Top Copper / Silkscreen</text>
+  <rect x="250" y="100" width="420" height="30" class="l4"/><text x="680" y="120" class="s">Substrate (FR-4)</text>
+  <rect x="250" y="130" width="420" height="30" class="l2"/><text x="680" y="150" class="s">Bottom Copper</text>
+  <rect x="250" y="160" width="420" height="20" class="l3"/><text x="680" y="175" class="s">Solder Mask / Finish</text>
+  <text x="460" y="215" class="s" text-anchor="middle">در بردهای چندلایه، لایه‌های زمین/توان و سیگنال برای EMI و یکپارچگی سیگنال مهم‌اند.</text>
+</svg>

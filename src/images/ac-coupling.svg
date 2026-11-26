@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .sig { stroke: #1565c0; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #2e7d32; stroke-width: 2.2; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">کوپلاژ AC (حذف DC افست)</text>
+  <line x1="70" y1="120" x2="400" y2="120" class="axis"/><line x1="520" y1="120" x2="850" y2="120" class="axis"/>
+  <path d="M70 90 C110 60,150 60,190 90 C230 120,270 120,310 90 C350 60,390 60,400 75" class="sig"/>
+  <path d="M520 120 C560 90,600 90,640 120 C680 150,720 150,760 120 C800 90,840 90,850 105" class="sig2"/>
+  <text x="235" y="160" class="s" text-anchor="middle">ورودی با DC offset</text>
+  <text x="685" y="160" class="s" text-anchor="middle">بعد از خازن کوپلاژ</text>
+  <text x="460" y="210" class="s" text-anchor="middle">خازن سری مؤلفهٔ DC را بلوک می‌کند و AC را عبور می‌دهد (با انتخاب مناسب مقدار).</text>
+</svg>
