@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 12px; fill: #374151; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">طیف الکترومغناطیسی (نمای کلی)</text>
+  <rect x="60" y="80" width="120" height="40" fill="#bbdefb" stroke="#1565c0"/><text x="120" y="105" class="s" text-anchor="middle">رادیو</text>
+  <rect x="180" y="80" width="120" height="40" fill="#c8e6c9" stroke="#2e7d32"/><text x="240" y="105" class="s" text-anchor="middle">مایکروویو</text>
+  <rect x="300" y="80" width="100" height="40" fill="#ffe0b2" stroke="#ef6c00"/><text x="350" y="105" class="s" text-anchor="middle">IR</text>
+  <rect x="400" y="80" width="80" height="40" fill="#fff9c4" stroke="#f9a825"/><text x="440" y="105" class="s" text-anchor="middle">مرئی</text>
+  <rect x="480" y="80" width="100" height="40" fill="#e1bee7" stroke="#8e24aa"/><text x="530" y="105" class="s" text-anchor="middle">UV</text>
+  <rect x="580" y="80" width="120" height="40" fill="#ffcdd2" stroke="#c62828"/><text x="640" y="105" class="s" text-anchor="middle">X-ray</text>
+  <text x="460" y="160" class="s" text-anchor="middle">از فرکانس پایین به بالا: طول موج کمتر، انرژی فوتون بیشتر.</text>
+</svg>

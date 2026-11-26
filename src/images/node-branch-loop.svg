@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .node { fill: #ef6c00; }
+    .loop { stroke: #1565c0; stroke-width: 2; fill: none; stroke-dasharray: 6 4; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">گره، شاخه و حلقه</text>
+  <rect x="260" y="70" width="400" height="140" class="w"/>
+  <line x1="460" y1="70" x2="460" y2="210" class="w"/>
+  <circle cx="260" cy="70" r="5" class="node"/><circle cx="460" cy="70" r="5" class="node"/>
+  <circle cx="660" cy="70" r="5" class="node"/><circle cx="260" cy="210" r="5" class="node"/>
+  <circle cx="460" cy="210" r="5" class="node"/><circle cx="660" cy="210" r="5" class="node"/>
+  <rect x="290" y="95" width="140" height="90" class="loop" rx="20"/>
+  <text x="240" y="60" class="s">گره</text>
+  <text x="360" y="145" class="s" fill="#1565c0">حلقه</text>
+  <text x="470" y="145" class="s">شاخه</text>
+  <text x="460" y="240" class="s" text-anchor="middle">گره: نقطه اتصال، شاخه: مسیر بین گره‌ها، حلقه: مسیر بسته.</text>
+</svg>

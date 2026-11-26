@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .ideal { stroke: #1565c0; stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+    .real { stroke: #ef6c00; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">محدودیت Slew Rate در Op-Amp</text>
+  <line x1="100" y1="190" x2="820" y2="190" class="axis"/>
+  <line x1="100" y1="50" x2="100" y2="190" class="axis"/>
+  <text x="810" y="210" class="s">t</text><text x="80" y="60" class="s">V</text>
+  <path d="M100 170 L220 170 L220 80 L520 80 L520 170 L820 170" class="ideal"/>
+  <path d="M100 170 L220 170 L280 80 L520 80 L580 170 L820 170" class="real"/>
+  <line x1="620" y1="55" x2="650" y2="55" class="ideal"/><text x="660" y="59" class="s">ایده‌آل</text>
+  <line x1="620" y1="75" x2="650" y2="75" class="real"/><text x="660" y="79" class="s">واقعی (محدود به Slew Rate)</text>
+</svg>
