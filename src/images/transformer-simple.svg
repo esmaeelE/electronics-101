@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .coil { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .core { stroke: #6b7280; stroke-width: 4; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">ترانسفورماتور (مفهومی)</text>
+
+  <!-- primary -->
+  <path d="M220 90 L300 90" class="w"/>
+  <path d="M300 90 C320 90,320 110,300 110 C320 110,320 130,300 130 C320 130,320 150,300 150 C320 150,320 170,300 170 C320 170,320 190,300 190" class="coil"/>
+  <path d="M220 190 L300 190" class="w"/>
+  <text x="180" y="145" class="s">Vp</text>
+  <text x="320" y="145" class="s">Np</text>
+
+  <!-- core -->
+  <line x1="360" y1="80" x2="360" y2="200" class="core"/>
+  <line x1="370" y1="80" x2="370" y2="200" class="core"/>
+
+  <!-- secondary -->
+  <path d="M430 90 C410 90,410 110,430 110 C410 110,410 130,430 130 C410 130,410 150,430 150 C410 150,410 170,430 170 C410 170,410 190,430 190" class="coil"/>
+  <path d="M430 90 L510 90" class="w"/>
+  <path d="M430 190 L510 190" class="w"/>
+  <text x="450" y="145" class="s">Ns</text>
+  <text x="530" y="145" class="s">Vs</text>
+
+  <text x="460" y="235" class="s" text-anchor="middle">رابطهٔ ایده‌آل: V2/V1 ≈ N2/N1 — توان تقریبی ثابت: V1×I1 ≈ V2×I2</text>
+</svg>

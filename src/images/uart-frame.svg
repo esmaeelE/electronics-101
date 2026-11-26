@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .bit { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; }
+    .st { stroke: #2e7d32; stroke-width: 2; fill: #e8f5e9; }
+    .sp { stroke: #ef6c00; stroke-width: 2; fill: #fff3e0; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">فریم UART (نمونهٔ 8N1)</text>
+
+  <rect x="60" y="90" width="70" height="50" class="st"/><text x="95" y="120" class="s" text-anchor="middle">Start</text>
+  <rect x="130" y="90" width="70" height="50" class="bit"/><text x="165" y="120" class="s" text-anchor="middle">D0</text>
+  <rect x="200" y="90" width="70" height="50" class="bit"/><text x="235" y="120" class="s" text-anchor="middle">D1</text>
+  <rect x="270" y="90" width="70" height="50" class="bit"/><text x="305" y="120" class="s" text-anchor="middle">D2</text>
+  <rect x="340" y="90" width="70" height="50" class="bit"/><text x="375" y="120" class="s" text-anchor="middle">D3</text>
+  <rect x="410" y="90" width="70" height="50" class="bit"/><text x="445" y="120" class="s" text-anchor="middle">D4</text>
+  <rect x="480" y="90" width="70" height="50" class="bit"/><text x="515" y="120" class="s" text-anchor="middle">D5</text>
+  <rect x="550" y="90" width="70" height="50" class="bit"/><text x="585" y="120" class="s" text-anchor="middle">D6</text>
+  <rect x="620" y="90" width="70" height="50" class="bit"/><text x="655" y="120" class="s" text-anchor="middle">D7</text>
+  <rect x="690" y="90" width="70" height="50" class="sp"/><text x="725" y="120" class="s" text-anchor="middle">Stop</text>
+
+  <text x="460" y="180" class="s" text-anchor="middle">8N1 = 8 بیت داده، بدون parity، 1 بیت stop. فرستنده و گیرنده باید روی baud rate توافق داشته باشند.</text>
+</svg>
