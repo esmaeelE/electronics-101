@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; rx: 6; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">مبدل کاهندهٔ Buck (مفهومی)</text>
+  <text x="120" y="120" class="s">Vin</text>
+  <line x1="150" y1="115" x2="240" y2="115" class="w"/>
+  <rect x="240" y="100" width="70" height="30" class="b"/><text x="275" y="120" class="s" text-anchor="middle">Switch</text>
+  <line x1="310" y1="115" x2="380" y2="115" class="w"/>
+  <rect x="380" y="100" width="90" height="30" class="b"/><text x="425" y="120" class="s" text-anchor="middle">Inductor</text>
+  <line x1="470" y1="115" x2="560" y2="115" class="w"/>
+  <text x="590" y="120" class="s">Vout</text>
+  <line x1="520" y1="115" x2="520" y2="170" class="w"/>
+  <line x1="510" y1="170" x2="530" y2="170" class="w"/><line x1="510" y1="178" x2="530" y2="178" class="w"/>
+  <line x1="520" y1="178" x2="520" y2="210" class="w"/><text x="540" y="175" class="s">C</text>
+  <line x1="350" y1="115" x2="350" y2="170" class="w"/>
+  <polygon points="350,170 335,195 365,195" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/><line x1="335" y1="195" x2="365" y2="195" stroke="#ef6c00" stroke-width="2"/>
+  <line x1="350" y1="195" x2="350" y2="210" class="w"/><text x="370" y="190" class="s">Diode</text>
+  <line x1="150" y1="210" x2="590" y2="210" class="w"/>
+  <text x="460" y="245" class="s" text-anchor="middle">سوئیچینگ PWM انرژی را به سلف/خازن منتقل می‌کند؛ خروجی کمتر از ورودی است.</text>
+</svg>

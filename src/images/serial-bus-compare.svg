@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 13px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; rx: 8; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">مقایسهٔ سریع باس‌های سریال</text>
+  <rect x="70" y="80" width="240" height="110" class="b"/>
+  <text x="190" y="105" class="s" text-anchor="middle" font-weight="700">UART</text>
+  <text x="190" y="130" class="s" text-anchor="middle">2 سیم (TX/RX) + GND</text>
+  <text x="190" y="150" class="s" text-anchor="middle">ناهمگام، point-to-point</text>
+  <text x="190" y="170" class="s" text-anchor="middle">ساده، سرعت متوسط</text>
+  <rect x="340" y="80" width="240" height="110" class="b"/>
+  <text x="460" y="105" class="s" text-anchor="middle" font-weight="700">I2C</text>
+  <text x="460" y="130" class="s" text-anchor="middle">2 سیم (SDA/SCL)</text>
+  <text x="460" y="150" class="s" text-anchor="middle">آدرس‌دهی، چند دستگاه</text>
+  <text x="460" y="170" class="s" text-anchor="middle">نیاز به pull-up</text>
+  <rect x="610" y="80" width="240" height="110" class="b"/>
+  <text x="730" y="105" class="s" text-anchor="middle" font-weight="700">SPI</text>
+  <text x="730" y="130" class="s" text-anchor="middle">SCK/MOSI/MISO/CS</text>
+  <text x="730" y="150" class="s" text-anchor="middle">سریع، full-duplex</text>
+  <text x="730" y="170" class="s" text-anchor="middle">سیم بیشتر</text>
+</svg>

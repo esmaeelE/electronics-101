@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .sig { stroke: #1565c0; stroke-width: 2.2; fill: none; }
+    .noise { stroke: #ef6c00; stroke-width: 1.5; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">سیگنال، نویز و SNR</text>
+  <line x1="80" y1="120" x2="420" y2="120" class="axis"/>
+  <line x1="500" y1="120" x2="840" y2="120" class="axis"/>
+  <path d="M80 120 C120 70,160 70,200 120 C240 170,280 170,320 120 C360 70,400 70,420 100" class="sig"/>
+  <path d="M80 120 L100 115 L120 125 L140 118 L160 122 L180 116 L200 124 L220 119 L240 123 L260 117 L280 124 L300 118 L320 122 L340 116 L360 124 L380 118 L400 123 L420 119" class="noise"/>
+  <text x="250" y="190" class="s" text-anchor="middle">SNR پایین: نویز قابل توجه</text>
+
+  <path d="M500 120 C540 70,580 70,620 120 C660 170,700 170,740 120 C780 70,820 70,840 100" class="sig"/>
+  <path d="M500 120 L520 118 L540 121 L560 119 L580 121 L600 119 L620 121 L640 119 L660 121 L680 119 L700 121 L720 119 L740 121 L760 119 L780 121 L800 119 L820 121 L840 120" class="noise"/>
+  <text x="670" y="190" class="s" text-anchor="middle">SNR بالا: سیگنال واضح‌تر</text>
+</svg>
