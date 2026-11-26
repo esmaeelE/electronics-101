@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .d { stroke: #1565c0; stroke-width: 2.2; fill: #e3f2fd; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">پل دیود تمام‌موج</text>
+
+  <line x1="260" y1="90" x2="460" y2="90" class="w"/>
+  <line x1="460" y1="90" x2="660" y2="90" class="w"/>
+  <line x1="260" y1="230" x2="460" y2="230" class="w"/>
+  <line x1="460" y1="230" x2="660" y2="230" class="w"/>
+
+  <!-- AC input -->
+  <line x1="260" y1="90" x2="260" y2="130" class="w"/>
+  <circle cx="260" cy="160" r="30" fill="#fff3e0" stroke="#ef6c00" stroke-width="2.5"/>
+  <text x="260" y="165" class="s" text-anchor="middle">AC</text>
+  <line x1="260" y1="190" x2="260" y2="230" class="w"/>
+
+  <!-- bridge diodes as diamonds simplified -->
+  <polygon points="360,90 390,120 360,150 330,120" class="d"/><text x="360" y="124" class="s" text-anchor="middle">D1</text>
+  <polygon points="560,90 590,120 560,150 530,120" class="d"/><text x="560" y="124" class="s" text-anchor="middle">D2</text>
+  <polygon points="360,170 390,200 360,230 330,200" class="d"/><text x="360" y="204" class="s" text-anchor="middle">D3</text>
+  <polygon points="560,170 590,200 560,230 530,200" class="d"/><text x="560" y="204" class="s" text-anchor="middle">D4</text>
+
+  <line x1="360" y1="150" x2="360" y2="170" class="w"/>
+  <line x1="560" y1="150" x2="560" y2="170" class="w"/>
+
+  <!-- load -->
+  <line x1="660" y1="90" x2="660" y2="130" class="w"/>
+  <rect x="635" y="130" width="50" height="60" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="660" y="165" class="s" text-anchor="middle">RL</text>
+  <line x1="660" y1="190" x2="660" y2="230" class="w"/>
+  <text x="700" y="95" class="s">+Vout</text>
+  <text x="700" y="235" class="s">−Vout</text>
+
+  <text x="460" y="280" class="s" text-anchor="middle">در هر نیم‌سیکل، دو دیود رسانا هستند و قطبیت خروجی ثابت می‌ماند.</text>
+</svg>
