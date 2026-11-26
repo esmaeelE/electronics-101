@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .bar { fill: #1565c0; }
+    .bar2 { fill: #ef6c00; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">هارمونیک‌ها در طیف فرکانسی (مفهومی)</text>
+  <line x1="100" y1="190" x2="820" y2="190" class="axis"/>
+  <line x1="100" y1="50" x2="100" y2="190" class="axis"/>
+  <text x="70" y="60" class="s">A</text>
+  <text x="810" y="210" class="s">f</text>
+  <rect x="160" y="80" width="40" height="110" class="bar"/><text x="180" y="210" class="s" text-anchor="middle">f1</text>
+  <rect x="260" y="130" width="40" height="60" class="bar2"/><text x="280" y="210" class="s" text-anchor="middle">3f1</text>
+  <rect x="360" y="150" width="40" height="40" class="bar2"/><text x="380" y="210" class="s" text-anchor="middle">5f1</text>
+  <rect x="460" y="165" width="40" height="25" class="bar2"/><text x="480" y="210" class="s" text-anchor="middle">7f1</text>
+  <text x="600" y="110" class="s">مولفهٔ اصلی</text>
+  <text x="600" y="140" class="s">هارمونیک‌های مرتبهٔ بالا</text>
+</svg>

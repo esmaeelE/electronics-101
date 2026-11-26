@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .analog { stroke: #1565c0; stroke-width: 2.2; fill: none; }
+    .quant { stroke: #ef6c00; stroke-width: 2.2; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">نمونه‌برداری و کوانتیزاسیون ADC</text>
+  <line x1="80" y1="210" x2="840" y2="210" class="axis"/>
+  <line x1="80" y1="40" x2="80" y2="210" class="axis"/>
+  <path d="M80 160 C150 100,220 100,290 160 C360 220,430 220,500 160 C570 100,640 100,710 160 C760 200,800 200,840 170" class="analog"/>
+  <path d="M80 160 L120 160 L120 130 L160 130 L160 120 L200 120 L200 130 L240 130 L240 160 L280 160 L280 190 L320 190 L320 200 L360 200 L360 190 L400 190 L400 160 L440 160 L440 130 L480 130 L480 120 L520 120 L520 130 L560 130 L560 160 L600 160 L600 190 L640 190 L640 200 L680 200 L680 180 L720 180 L720 160 L760 160 L760 170 L800 170 L800 175 L840 175" class="quant"/>
+  <line x1="620" y1="45" x2="650" y2="45" class="analog"/><text x="660" y="49" class="s">سیگنال آنالوگ</text>
+  <line x1="620" y1="65" x2="650" y2="65" class="quant"/><text x="660" y="69" class="s">سطح کوانتیزه</text>
+</svg>
