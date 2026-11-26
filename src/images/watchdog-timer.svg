@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; rx: 8; }
+    .a { stroke: #546e7a; stroke-width: 2.5; fill: none; marker-end: url(#ar); }
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#546e7a"/></marker></defs>
+  <text x="460" y="34" class="t" text-anchor="middle">واچ‌داگ تایمر</text>
+  <rect x="120" y="90" width="180" height="60" class="b"/><text x="210" y="125" class="s" text-anchor="middle">فریمور در حال اجرا</text>
+  <rect x="380" y="90" width="180" height="60" class="b"/><text x="470" y="120" class="s" text-anchor="middle">بازآرایی واچ‌داگ</text><text x="470" y="138" class="s" text-anchor="middle">(Kick/Refresh)</text>
+  <rect x="640" y="90" width="160" height="60" class="b"/><text x="720" y="125" class="s" text-anchor="middle">ریست در صورت قفل</text>
+  <path d="M300 120 L380 120" class="a"/><path d="M560 120 L640 120" class="a"/>
+  <text x="460" y="200" class="s" text-anchor="middle">اگر نرم‌افزار به موقع واچ‌داگ را بازآرایی نکند، سیستم برای بازیابی ریست می‌شود.</text>
+</svg>

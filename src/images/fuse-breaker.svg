@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; rx: 8; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">حفاظت مدار: فیوز و بریکر</text>
+  <rect x="160" y="85" width="240" height="90" class="b"/>
+  <text x="280" y="115" class="s" text-anchor="middle" font-weight="700">فیوز</text>
+  <text x="280" y="140" class="s" text-anchor="middle">یک‌بار مصرف</text>
+  <text x="280" y="160" class="s" text-anchor="middle">ساده و سریع</text>
+  <rect x="520" y="85" width="240" height="90" class="b"/>
+  <text x="640" y="115" class="s" text-anchor="middle" font-weight="700">بریکر</text>
+  <text x="640" y="140" class="s" text-anchor="middle">قابل ریست</text>
+  <text x="640" y="160" class="s" text-anchor="middle">مناسب توزیع/پنل</text>
+  <text x="460" y="210" class="s" text-anchor="middle">هر دو در اضافه‌جریان مدار را قطع می‌کنند؛ انتخاب باید بر اساس بار و جریان خطا باشد.</text>
+</svg>
