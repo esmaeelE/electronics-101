@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 13px; fill: #374151; }
+    .b { stroke: #1565c0; stroke-width: 2; fill: #e3f2fd; rx: 8; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">ابزارهای رایج دیباگ الکترونیک</text>
+  <rect x="60" y="80" width="150" height="70" class="b"/><text x="135" y="110" class="s" text-anchor="middle">مولتی‌متر</text><text x="135" y="130" class="s" text-anchor="middle">ولتاژ/جریان/پیوستگی</text>
+  <rect x="230" y="80" width="150" height="70" class="b"/><text x="305" y="110" class="s" text-anchor="middle">اسیلوسکوپ</text><text x="305" y="130" class="s" text-anchor="middle">شکل موج/زمان‌بندی</text>
+  <rect x="400" y="80" width="150" height="70" class="b"/><text x="475" y="110" class="s" text-anchor="middle">لاجیک آنالایزر</text><text x="475" y="130" class="s" text-anchor="middle">پروتکل دیجیتال</text>
+  <rect x="570" y="80" width="150" height="70" class="b"/><text x="645" y="110" class="s" text-anchor="middle">منبع تغذیه</text><text x="645" y="130" class="s" text-anchor="middle">تزریق کنترل‌شده توان</text>
+  <rect x="740" y="80" width="120" height="70" class="b"/><text x="800" y="110" class="s" text-anchor="middle">لاگ/دیباگر</text><text x="800" y="130" class="s" text-anchor="middle">رفتار فریمور</text>
+  <text x="460" y="210" class="s" text-anchor="middle">ترکیب ابزار مناسب با اندازه‌گیری هدفمند، زمان عیب‌یابی را کم می‌کند.</text>
+</svg>

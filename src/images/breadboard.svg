@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 13px; fill: #374151; }
+    .board { fill: #f8fafc; stroke: #9ca3af; stroke-width: 2; }
+    .hole { fill: #d1d5db; }
+    .railp { fill: #fecaca; }
+    .railn { fill: #bfdbfe; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">ساختار سادهٔ بردبورد</text>
+  <rect x="120" y="60" width="680" height="150" class="board" rx="8"/>
+  <rect x="130" y="70" width="20" height="130" class="railp" opacity="0.5"/>
+  <rect x="155" y="70" width="20" height="130" class="railn" opacity="0.5"/>
+  <rect x="745" y="70" width="20" height="130" class="railn" opacity="0.5"/>
+  <rect x="770" y="70" width="20" height="130" class="railp" opacity="0.5"/>
+  <!-- holes -->
+  <g class="hole">
+    <!-- simplified holes -->
+    <circle cx="210" cy="95" r="4"/><circle cx="240" cy="95" r="4"/><circle cx="270" cy="95" r="4"/><circle cx="300" cy="95" r="4"/><circle cx="330" cy="95" r="4"/>
+    <circle cx="210" cy="115" r="4"/><circle cx="240" cy="115" r="4"/><circle cx="270" cy="115" r="4"/><circle cx="300" cy="115" r="4"/><circle cx="330" cy="115" r="4"/>
+    <circle cx="210" cy="135" r="4"/><circle cx="240" cy="135" r="4"/><circle cx="270" cy="135" r="4"/><circle cx="300" cy="135" r="4"/><circle cx="330" cy="135" r="4"/>
+    <circle cx="210" cy="165" r="4"/><circle cx="240" cy="165" r="4"/><circle cx="270" cy="165" r="4"/><circle cx="300" cy="165" r="4"/><circle cx="330" cy="165" r="4"/>
+    <circle cx="210" cy="185" r="4"/><circle cx="240" cy="185" r="4"/><circle cx="270" cy="185" r="4"/><circle cx="300" cy="185" r="4"/><circle cx="330" cy="185" r="4"/>
+  </g>
+  <text x="140" y="225" class="s">ریل تغذیه +</text>
+  <text x="165" y="225" class="s">ریل -</text>
+  <text x="430" y="225" class="s">ردیف‌های میانی معمولاً به‌صورت افقی متصل‌اند؛ شیار وسط دو بخش را جدا می‌کند.</text>
+</svg>
