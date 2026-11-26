@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .in { stroke: #1565c0; stroke-width: 2; fill: none; }
+    .out { stroke: #2e7d32; stroke-width: 2.5; fill: none; }
+    .th { stroke: #ef6c00; stroke-width: 1.5; stroke-dasharray: 6 4; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">مقایسه‌گر با هیسترزیس (Schmitt Trigger)</text>
+  <line x1="80" y1="160" x2="860" y2="160" class="axis"/>
+  <line x1="80" y1="50" x2="80" y2="250" class="axis"/>
+  <text x="50" y="165" class="s">0</text>
+  <text x="845" y="180" class="s">t</text>
+
+  <!-- thresholds -->
+  <line x1="80" y1="110" x2="860" y2="110" class="th"/>
+  <line x1="80" y1="140" x2="860" y2="140" class="th"/>
+  <text x="865" y="114" class="s">Vth+</text>
+  <text x="865" y="144" class="s">Vth-</text>
+
+  <!-- noisy input -->
+  <path d="M80 150 L120 130 L150 145 L180 120 L210 135 L240 100 L270 125 L300 145 L330 155 L360 130 L390 150 L420 120 L450 135 L480 150 L510 170 L540 145 L570 165 L600 140 L630 155 L660 120 L690 140 L720 110 L750 135 L780 150 L810 130 L840 145" class="in"/>
+
+  <!-- output -->
+  <path d="M80 210 L240 210 L240 70 L510 70 L510 210 L720 210 L720 70 L840 70" class="out"/>
+
+  <line x1="650" y1="45" x2="680" y2="45" class="in"/><text x="690" y="49" class="s">ورودی پرنویز</text>
+  <line x1="650" y1="65" x2="680" y2="65" class="out"/><text x="690" y="69" class="s">خروجی تمیز</text>
+  <text x="460" y="280" class="s" text-anchor="middle">هیسترزیس از چattering خروجی در اطراف آستانه جلوگیری می‌کند.</text>
+</svg>
