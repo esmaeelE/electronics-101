@@ -69,4 +69,9 @@
 | PSRR | Power Supply Rejection Ratio | نسبت حذف اغتشاش منبع تغذیه |
 | CMRR | Common-Mode Rejection Ratio | نسبت حذف سیگنال مشترک |
 | BOM Cost | BOM Cost | هزینهٔ قطعات فهرست ساخت |
+| Headroom | Headroom | فاصلهٔ سیگنال تا محدودیت ریل/اشباع |
+| Wheatstone | Wheatstone Bridge | پل مقاومتی برای اندازه‌گیری دقیق |
+| H-Bridge | H-Bridge | مدار کنترل جهت جریان موتور DC |
+| Clipping | Clipping | بریده شدن قلهٔ سیگنال بر اثر محدودیت |
+| Brownout | Brownout | افت ولتاژ تغذیه زیر سطح پایدار |
 | زمین | Ground | نقطهٔ مرجع پتانسیل در مدار |

@@ -162,3 +162,24 @@ Nyquist: fs >= 2 × f_max
 V2/V1 ≈ N2/N1    (ترانسفورماتور ایده‌آل)
 I2/I1 ≈ N1/N2    (ترانسفورماتور ایده‌آل، بدون تلفات)
 ```
+
+## بهره و دسی‌بل
+
+```text
+Gain_V = Vout / Vin
+Gain_dB = 20 × log10(Vout/Vin)
+Gain_P_dB = 10 × log10(Pout/Pin)
+```
+
+## پل Wheatstone (تعادل)
+
+```text
+Vout = 0  وقتی  R1/R2 = R3/R4
+```
+
+## شارژ RC (ولتاژ خازن)
+
+```text
+Vc(t) = Vfinal × (1 - e^(-t/RC))
+Vdischarge(t) = V0 × e^(-t/RC)
+```
