@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.5;fill:none}.b{stroke:#1565c0;stroke-width:2;fill:#e3f2fd;rx:8}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">اندازه‌گیری جریان با مقاومت شنت</text>
+  <line x1="140" y1="120" x2="300" y2="120" class="w"/><text x="110" y="124" class="s">منبع</text>
+  <rect x="300" y="100" width="90" height="40" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+  <text x="345" y="125" class="s" text-anchor="middle">Rshunt</text>
+  <line x1="390" y1="120" x2="560" y2="120" class="w"/>
+  <rect x="560" y="95" width="120" height="50" class="b"/><text x="620" y="125" class="s" text-anchor="middle">بار</text>
+  <line x1="680" y1="120" x2="780" y2="120" class="w"/>
+  <text x="460" y="185" class="s" text-anchor="middle">با اندازه‌گیری ولتاژ روی شنت: I = Vshunt / Rshunt</text>
+</svg>
