@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.b{stroke:#2e7d32;stroke-width:2;fill:#e8f5e9;rx:8}.a{stroke:#546e7a;stroke-width:2;fill:none;marker-end:url(#ar)}</style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#546e7a"/></marker></defs>
+  <text x="460" y="34" class="t" text-anchor="middle">حفاظت باتری با BMS</text>
+  <rect x="110" y="95" width="150" height="50" class="b"/><text x="185" y="125" class="s" text-anchor="middle">باتری/سلول‌ها</text>
+  <rect x="320" y="95" width="150" height="50" class="b"/><text x="395" y="125" class="s" text-anchor="middle">BMS</text>
+  <rect x="530" y="95" width="130" height="50" class="b"/><text x="595" y="125" class="s" text-anchor="middle">شارژر/بار</text>
+  <rect x="720" y="95" width="120" height="50" class="b"/><text x="780" y="125" class="s" text-anchor="middle">حفاظت</text>
+  <path d="M260 120 L320 120" class="a"/><path d="M470 120 L530 120" class="a"/><path d="M660 120 L720 120" class="a"/>
+  <text x="460" y="190" class="s" text-anchor="middle">BMS از بیش‌شارژ، بیش‌دشارژ، اتصال کوتاه و دمای نامناسب جلوگیری می‌کند.</text>
+</svg>

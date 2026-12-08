@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:14px;fill:#374151}.axis{stroke:#9ca3af;stroke-width:1.2}.sig{stroke:#1565c0;stroke-width:2.5;fill:none}.bad{stroke:#c62828;stroke-width:2;fill:none}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">جبران‌سازی پروب اسیلوسکوپ (مفهومی)</text>
+  <line x1="100" y1="150" x2="360" y2="150" class="axis"/><path d="M100 150 L130 150 L130 90 L220 90 L220 150 L250 150 L250 90 L340 90 L340 150 L360 150" class="sig"/>
+  <text x="230" y="185" class="s" text-anchor="middle">Compensated</text>
+  <line x1="520" y1="150" x2="780" y2="150" class="axis"/><path d="M520 150 L550 150 L550 90 L580 100 L640 140 L640 150 L670 150 L670 90 L700 100 L760 140 L760 150 L780 150" class="bad"/>
+  <text x="650" y="185" class="s" text-anchor="middle">Under/Over compensated</text>
+</svg>
