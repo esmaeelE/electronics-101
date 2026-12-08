@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.2;fill:none}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">اینورتر CMOS (مفهومی)</text>
+  <text x="460" y="65" class="s" text-anchor="middle">VDD</text>
+  <line x1="460" y1="70" x2="460" y2="95" class="w"/>
+  <rect x="430" y="95" width="60" height="35" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="460" y="117" class="s" text-anchor="middle">PMOS</text>
+  <line x1="460" y1="130" x2="460" y2="155" class="w"/>
+  <line x1="460" y1="155" x2="560" y2="155" class="w"/>
+  <text x="575" y="160" class="s">OUT</text>
+  <line x1="460" y1="155" x2="460" y2="180" class="w"/>
+  <rect x="430" y="180" width="60" height="35" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+  <text x="460" y="202" class="s" text-anchor="middle">NMOS</text>
+  <line x1="460" y1="215" x2="460" y2="240" class="w"/>
+  <text x="460" y="252" class="s" text-anchor="middle">GND</text>
+  <line x1="360" y1="112" x2="430" y2="112" class="w"/>
+  <line x1="360" y1="197" x2="430" y2="197" class="w"/>
+  <line x1="360" y1="112" x2="360" y2="197" class="w"/>
+  <line x1="300" y1="155" x2="360" y2="155" class="w"/>
+  <text x="280" y="160" class="s">IN</text>
+</svg>
