@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">سطح‌های منطقی (نمونهٔ 5V)</text>
+  <rect x="200" y="70" width="520" height="35" fill="#c8e6c9" stroke="#2e7d32"/><text x="460" y="93" class="s" text-anchor="middle">HIGH (ولتاژ بالا، نزدیک 5V)</text>
+  <rect x="200" y="105" width="520" height="35" fill="#fff9c4" stroke="#f9a825"/><text x="460" y="128" class="s" text-anchor="middle">ناحیهٔ نامعین / نویز</text>
+  <rect x="200" y="140" width="520" height="35" fill="#bbdefb" stroke="#1565c0"/><text x="460" y="163" class="s" text-anchor="middle">LOW (ولتاژ پایین، نزدیک 0V)</text>
+  <text x="460" y="200" class="s" text-anchor="middle">آستانه‌های دقیق LOW/HIGH به خانوادهٔ منطقی (TTL/CMOS) بستگی دارد.</text>
+</svg>
