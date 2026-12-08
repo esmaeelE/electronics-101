@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.2;fill:none}.b{stroke:#1565c0;stroke-width:2;fill:#e3f2fd;rx:8}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">حفاظت ورودی در برابر ESD/ولتاژ اضافه</text>
+  <line x1="120" y1="130" x2="260" y2="130" class="w"/>
+  <text x="90" y="135" class="s">IN</text>
+  <rect x="260" y="112" width="90" height="36" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+  <text x="305" y="135" class="s" text-anchor="middle">R سری</text>
+  <line x1="350" y1="130" x2="520" y2="130" class="w"/>
+  <line x1="430" y1="130" x2="430" y2="170" class="w"/>
+  <polygon points="415,170 445,170 430,195" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <line x1="415" y1="195" x2="445" y2="195" stroke="#2e7d32" stroke-width="2"/>
+  <line x1="430" y1="195" x2="430" y2="215" class="w"/>
+  <line x1="415" y1="215" x2="445" y2="215" class="w"/>
+  <text x="455" y="188" class="s">TVS/دیود</text>
+  <rect x="520" y="100" width="140" height="60" class="b"/>
+  <text x="590" y="135" class="s" text-anchor="middle">MCU/IC</text>
+  <text x="460" y="228" class="s" text-anchor="middle">مقاومت سری جریان را محدود می‌کند و TVS انرژی گذرا را منحرف می‌کند.</text>
+</svg>
