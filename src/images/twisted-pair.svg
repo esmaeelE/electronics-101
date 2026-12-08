@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:14px;fill:#374151}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">کابل زوج تابیده</text>
+  <path d="M120 100 C170 60,220 140,270 100 C320 60,370 140,420 100 C470 60,520 140,570 100 C620 60,670 140,720 100 C760 70,790 120,820 100" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <path d="M120 100 C170 140,220 60,270 100 C320 140,370 60,420 100 C470 140,520 60,570 100 C620 140,670 60,720 100 C760 130,790 80,820 100" fill="none" stroke="#ef6c00" stroke-width="3"/>
+  <text x="460" y="170" class="s" text-anchor="middle">تابیدن زوج سیم‌ها تداخل الکترومغناطیسی را کاهش می‌دهد.</text>
+</svg>

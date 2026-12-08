@@ -49,6 +49,8 @@
 | Input Pull-up | کلید به GND | حالت پیش‌فرض HIGH |
 | PWM Output | کنترل توان متوسط | مناسب LED/Motor با مدار مناسب |
 
+![حالت‌های ورودی GPIO](images/gpio-input-modes.svg)
+
 مثال Duty Cycle: اگر در دورهٔ 10ms، سیگنال 2ms روشن باشد، Duty Cycle برابر 20٪ است.
 
 ![نمونهٔ PWM با Duty Cycle های متفاوت](images/pwm-duty-cycle.svg)
