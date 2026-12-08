@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.2;fill:none}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">خروجی Open-Drain / Open-Collector</text>
+  <line x1="260" y1="70" x2="260" y2="100" class="w"/><text x="260" y="62" class="s" text-anchor="middle">VCC</text>
+  <rect x="245" y="100" width="30" height="50" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+  <text x="285" y="130" class="s">Rpull-up</text>
+  <line x1="260" y1="150" x2="260" y2="170" class="w"/>
+  <line x1="260" y1="170" x2="420" y2="170" class="w"/>
+  <text x="430" y="174" class="s">خط SDA/SCL یا خروجی مشترک</text>
+  <line x1="260" y1="170" x2="260" y2="190" class="w"/>
+  <rect x="235" y="190" width="50" height="25" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="260" y="207" class="s" text-anchor="middle">MOSFET</text>
+  <line x1="260" y1="215" x2="260" y2="235" class="w"/>
+  <line x1="245" y1="235" x2="275" y2="235" class="w"/>
+  <text x="560" y="115" class="s">ترانزیستور OFF → خط توسط pull-up به HIGH می‌رود</text>
+  <text x="560" y="145" class="s">ترانزیستور ON → خط به GND کشیده می‌شود (LOW)</text>
+</svg>
