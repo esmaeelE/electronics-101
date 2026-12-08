@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:14px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.5;fill:none}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">قطبیت LED</text>
+  <line x1="260" y1="120" x2="380" y2="120" class="w"/>
+  <polygon points="380,95 380,145 420,120" fill="#fff3e0" stroke="#ef6c00" stroke-width="2.5"/>
+  <line x1="420" y1="95" x2="420" y2="145" stroke="#ef6c00" stroke-width="2.5"/>
+  <line x1="420" y1="120" x2="540" y2="120" class="w"/>
+  <line x1="430" y1="95" x2="450" y2="75" class="w"/><line x1="445" y1="100" x2="465" y2="80" class="w"/>
+  <text x="320" y="145" class="s" text-anchor="middle">آند (+)</text>
+  <text x="500" y="145" class="s" text-anchor="middle">کاتد (-)</text>
+  <text x="460" y="190" class="s" text-anchor="middle">پایهٔ بلندتر معمولاً آند است؛ سمت تخت بدنه معمولاً کاتد.</text>
+</svg>
