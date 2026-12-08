@@ -116,6 +116,8 @@ XOR دو ورودی:
 
 ![فلیپ‌فلاپ D](images/d-flip-flop.svg)
 
+![شمارندهٔ باینری](images/binary-counter.svg)
+
 ## از گیت تا سیستم
 
 ```text

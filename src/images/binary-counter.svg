@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .sig { stroke: #1565c0; stroke-width: 2.2; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">شمارندهٔ باینری (مفهومی)</text>
+  <text x="80" y="85" class="s">CLK</text>
+  <path d="M140 95 L170 95 L170 70 L200 70 L200 95 L230 95 L230 70 L260 70 L260 95 L290 95 L290 70 L320 70 L320 95 L350 95 L350 70 L380 70 L380 95 L410 95 L410 70 L440 70 L440 95 L470 95 L470 70 L500 70 L500 95" class="sig"/>
+  <text x="80" y="135" class="s">Q0</text>
+  <path d="M140 145 L170 145 L170 120 L230 120 L230 145 L290 145 L290 120 L350 120 L350 145 L410 145 L410 120 L470 120 L470 145 L500 145" class="sig"/>
+  <text x="80" y="175" class="s">Q1</text>
+  <path d="M140 185 L230 185 L230 160 L350 160 L350 185 L470 185 L470 160 L500 160" class="sig"/>
+  <text x="560" y="120" class="s">هر لبه/پالس شمارش را تغییر می‌دهد</text>
+  <text x="560" y="150" class="s">Q0 سریع‌تر از Q1 تغییر می‌کند</text>
+</svg>
