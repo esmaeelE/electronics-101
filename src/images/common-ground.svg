@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:14px;fill:#374151}.w{stroke:#1f2937;stroke-width:2.5;fill:none}.b{stroke:#1565c0;stroke-width:2;fill:#e3f2fd;rx:8}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">زمین مشترک (Common Ground)</text>
+  <rect x="150" y="80" width="140" height="50" class="b"/><text x="220" y="110" class="s" text-anchor="middle">ماژول A</text>
+  <rect x="390" y="80" width="140" height="50" class="b"/><text x="460" y="110" class="s" text-anchor="middle">MCU</text>
+  <rect x="630" y="80" width="140" height="50" class="b"/><text x="700" y="110" class="s" text-anchor="middle">ماژول B</text>
+  <line x1="290" y1="105" x2="390" y2="105" class="w"/><text x="340" y="95" class="s" text-anchor="middle">Signal</text>
+  <line x1="530" y1="105" x2="630" y2="105" class="w"/><text x="580" y="95" class="s" text-anchor="middle">Signal</text>
+  <line x1="220" y1="130" x2="220" y2="170" class="w"/><line x1="460" y1="130" x2="460" y2="170" class="w"/><line x1="700" y1="130" x2="700" y2="170" class="w"/>
+  <line x1="220" y1="170" x2="700" y2="170" class="w"/>
+  <line x1="460" y1="170" x2="460" y2="190" class="w"/><line x1="445" y1="190" x2="475" y2="190" class="w"/><line x1="450" y1="197" x2="470" y2="197" class="w"/><line x1="455" y1="204" x2="465" y2="204" class="w"/>
+  <text x="460" y="220" class="s" text-anchor="middle">GND</text>
+</svg>

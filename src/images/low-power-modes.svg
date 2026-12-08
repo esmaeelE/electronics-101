@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.b{stroke:#1565c0;stroke-width:2;fill:#e3f2fd;rx:8}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">حالت‌های مصرف توان در MCU</text>
+  <rect x="80" y="90" width="170" height="60" class="b"/><text x="165" y="115" class="s" text-anchor="middle">Run</text><text x="165" y="135" class="s" text-anchor="middle">مصرف کامل</text>
+  <rect x="290" y="90" width="170" height="60" class="b"/><text x="375" y="115" class="s" text-anchor="middle">Sleep</text><text x="375" y="135" class="s" text-anchor="middle">CPU خاموش</text>
+  <rect x="500" y="90" width="170" height="60" class="b"/><text x="585" y="115" class="s" text-anchor="middle">Stop</text><text x="585" y="135" class="s" text-anchor="middle">کلاک کمتر</text>
+  <rect x="710" y="90" width="130" height="60" class="b"/><text x="775" y="115" class="s" text-anchor="middle">Standby</text><text x="775" y="135" class="s" text-anchor="middle">حداقل مصرف</text>
+  <text x="460" y="190" class="s" text-anchor="middle">مصرف کمتر معمولاً با زمان بیداری طولانی‌تر و کاهش قابلیت‌ها همراه است.</text>
+</svg>
