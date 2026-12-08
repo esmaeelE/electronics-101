@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}.axis{stroke:#9ca3af;stroke-width:1.2}.sig{stroke:#1565c0;stroke-width:2.5;fill:none}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">پدیدهٔ Bounce در کلید مکانیکی</text>
+  <line x1="100" y1="180" x2="820" y2="180" class="axis"/>
+  <line x1="100" y1="60" x2="100" y2="180" class="axis"/>
+  <path d="M100 160 L220 160 L230 90 L245 150 L260 95 L280 145 L300 90 L340 90 L700 90 L710 160 L725 100 L740 155 L760 160 L820 160" class="sig"/>
+  <text x="240" y="205" class="s">فشردن کلید</text>
+  <text x="700" y="205" class="s">رها کردن</text>
+  <text x="460" y="225" class="s" text-anchor="middle">پرش‌های سریع باعث چند بار تشخیص لبه می‌شوند؛ دیباونس لازم است.</text>
+</svg>
