@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 20px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .c { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">فیلتر RC بالاگذر (Passive)</text>
+  <line x1="160" y1="120" x2="280" y2="120" class="w"/>
+  <text x="130" y="125" class="s">Vin</text>
+  <line x1="280" y1="90" x2="280" y2="150" class="c"/>
+  <path d="M300 90 Q320 120 300 150" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+  <line x1="300" y1="120" x2="430" y2="120" class="w"/>
+  <text x="290" y="78" class="s" text-anchor="middle">C</text>
+  <line x1="430" y1="120" x2="430" y2="170" class="w"/>
+  <rect x="415" y="170" width="30" height="50" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+  <text x="455" y="200" class="s">R</text>
+  <line x1="430" y1="220" x2="430" y2="240" class="w"/>
+  <line x1="410" y1="240" x2="450" y2="240" class="w"/>
+  <line x1="430" y1="120" x2="560" y2="120" class="w"/>
+  <text x="575" y="125" class="s">Vout</text>
+  <text x="460" y="255" class="s" text-anchor="middle" font-size="13">فرکانس‌های بالا عبور می‌کنند؛ فرکانس‌های پایین تضعیف می‌شوند (fc = 1/(2πRC)).</text>
+</svg>
