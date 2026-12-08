@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" font-family="Vazirmatn, Arial, sans-serif">
+  <style>.t{font-size:20px;fill:#1f2937;font-weight:700}.s{font-size:13px;fill:#374151}</style>
+  <text x="460" y="34" class="t" text-anchor="middle">انتقال نور در فیبر نوری (مفهومی)</text>
+  <rect x="120" y="90" width="680" height="60" rx="30" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <rect x="150" y="105" width="620" height="30" rx="15" fill="#bbdefb" stroke="#64b5f6"/>
+  <path d="M170 120 L240 105 L310 135 L380 105 L450 135 L520 105 L590 135 L660 105 L730 120" fill="none" stroke="#ef6c00" stroke-width="3"/>
+  <text x="90" y="125" class="s">نور</text>
+  <text x="800" y="125" class="s">گیرنده</text>
+  <text x="460" y="185" class="s" text-anchor="middle">نور در هستهٔ فیبر هدایت می‌شود؛ تلفات و تداخل نسبت به کابل مسی کمتر است.</text>
+</svg>
