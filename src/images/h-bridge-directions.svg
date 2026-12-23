@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .w { stroke: #1f2937; stroke-width: 2.5; fill: none; }
+    .cl { stroke: #1565c0; stroke-width: 2.5; fill: #bbdefb; }
+    .op { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .mot { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; }
+    .arr { fill: #2e7d32; }
+    .gl { stroke: #2e7d32; stroke-width: 3; fill: none; }
+  </style>
+  <text x="460" y="30" class="t" text-anchor="middle">تغییر جهت جریان موتور با پل H</text>
+
+  <text x="270" y="55" class="s" text-anchor="middle" font-weight="700">حالت ۱: S1 و S4 بسته</text>
+  <text x="270" y="86" class="s" text-anchor="middle">V+</text>
+  <line x1="150" y1="95" x2="390" y2="95" class="w"/>
+  <line x1="270" y1="74" x2="270" y2="95" class="w"/>
+  <line x1="150" y1="95" x2="150" y2="120" class="w"/>
+  <rect x="127" y="120" width="46" height="35" class="cl"/><text x="150" y="142" class="s" text-anchor="middle">S1</text>
+  <line x1="150" y1="155" x2="150" y2="225" class="w"/>
+  <rect x="127" y="225" width="46" height="35" class="op"/><text x="150" y="247" class="s" text-anchor="middle">S3</text>
+  <line x1="150" y1="260" x2="150" y2="295" class="w"/>
+  <line x1="390" y1="95" x2="390" y2="120" class="w"/>
+  <rect x="367" y="120" width="46" height="35" class="op"/><text x="390" y="142" class="s" text-anchor="middle">S2</text>
+  <line x1="390" y1="155" x2="390" y2="225" class="w"/>
+  <rect x="367" y="225" width="46" height="35" class="cl"/><text x="390" y="247" class="s" text-anchor="middle">S4</text>
+  <line x1="390" y1="260" x2="390" y2="295" class="w"/>
+  <line x1="150" y1="295" x2="390" y2="295" class="w"/>
+  <line x1="270" y1="295" x2="270" y2="312" class="w"/>
+  <text x="270" y="330" class="s" text-anchor="middle">GND</text>
+  <line x1="150" y1="195" x2="240" y2="195" class="w"/>
+  <line x1="300" y1="195" x2="390" y2="195" class="w"/>
+  <circle cx="270" cy="195" r="30" class="mot"/>
+  <text x="270" y="200" class="s" text-anchor="middle">M</text>
+  <path d="M235 152 L300 152" class="gl"/>
+  <polygon points="307,152 293,145 293,159" class="arr"/>
+  <text x="271" y="139" class="s" text-anchor="middle">جریان</text>
+
+  <text x="690" y="55" class="s" text-anchor="middle" font-weight="700">حالت ۲: S2 و S3 بسته</text>
+  <text x="690" y="86" class="s" text-anchor="middle">V+</text>
+  <line x1="570" y1="95" x2="810" y2="95" class="w"/>
+  <line x1="690" y1="74" x2="690" y2="95" class="w"/>
+  <line x1="570" y1="95" x2="570" y2="120" class="w"/>
+  <rect x="547" y="120" width="46" height="35" class="op"/><text x="570" y="142" class="s" text-anchor="middle">S1</text>
+  <line x1="570" y1="155" x2="570" y2="225" class="w"/>
+  <rect x="547" y="225" width="46" height="35" class="cl"/><text x="570" y="247" class="s" text-anchor="middle">S3</text>
+  <line x1="570" y1="260" x2="570" y2="295" class="w"/>
+  <line x1="810" y1="95" x2="810" y2="120" class="w"/>
+  <rect x="787" y="120" width="46" height="35" class="cl"/><text x="810" y="142" class="s" text-anchor="middle">S2</text>
+  <line x1="810" y1="155" x2="810" y2="225" class="w"/>
+  <rect x="787" y="225" width="46" height="35" class="op"/><text x="810" y="247" class="s" text-anchor="middle">S4</text>
+  <line x1="810" y1="260" x2="810" y2="295" class="w"/>
+  <line x1="570" y1="295" x2="810" y2="295" class="w"/>
+  <line x1="690" y1="295" x2="690" y2="312" class="w"/>
+  <text x="690" y="330" class="s" text-anchor="middle">GND</text>
+  <line x1="570" y1="195" x2="660" y2="195" class="w"/>
+  <line x1="720" y1="195" x2="810" y2="195" class="w"/>
+  <circle cx="690" cy="195" r="30" class="mot"/>
+  <text x="690" y="200" class="s" text-anchor="middle">M</text>
+  <path d="M725 152 L660 152" class="gl"/>
+  <polygon points="653,152 667,145 667,159" class="arr"/>
+  <text x="689" y="139" class="s" text-anchor="middle">جریان</text>
+</svg>

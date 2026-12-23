@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .wv { stroke: #1565c0; stroke-width: 3; fill: none; }
+    .wv2 { stroke: #ef6c00; stroke-width: 3; fill: none; }
+    .guide { stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+  </style>
+  <text x="440" y="32" class="t" text-anchor="middle">شکل موج Astable: خروجی و ولتاژ خازن</text>
+
+  <path d="M90 60 L90 160" class="axis"/>
+  <path d="M90 160 L830 160" class="axis"/>
+  <text x="78" y="95" class="s" text-anchor="end">OUT</text>
+  <path d="M90 160 L140 160 L140 85 L280 85 L280 160 L420 160 L420 85 L560 85 L560 160 L700 160 L700 85 L830 85" class="wv"/>
+
+  <path d="M90 185 L90 300" class="axis"/>
+  <path d="M90 300 L830 300" class="axis"/>
+  <text x="78" y="205" class="s" text-anchor="end">VC</text>
+  <text x="838" y="300" class="s">t</text>
+  <path d="M90 210 L790 210" class="guide"/>
+  <text x="800" y="215" class="s">2/3 VCC</text>
+  <path d="M90 285 L790 285" class="guide"/>
+  <text x="800" y="290" class="s">1/3 VCC</text>
+  <path d="M90 285 L140 285 L280 210 L420 285 L560 210 L700 285 L830 235" class="wv2"/>
+
+  <path d="M140 65 L140 300" class="guide"/>
+  <path d="M280 65 L280 300" class="guide"/>
+  <path d="M420 65 L420 300" class="guide"/>
+  <path d="M560 65 L560 300" class="guide"/>
+  <path d="M700 65 L700 300" class="guide"/>
+  <text x="440" y="332" class="s" text-anchor="middle">خروجی بالا ← خازن شارژ می‌شود تا 2/3 VCC ؛ خروجی پایین ← دشارژ تا 1/3 VCC</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .m { font-size: 15px; fill: #1565c0; font-weight: 700; font-family: monospace; }
+    .line { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .comp { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .led { stroke: #ef6c00; stroke-width: 2.5; fill: #fff3e0; }
+    .ray { stroke: #ef6c00; stroke-width: 2; fill: none; }
+    .gnd { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="430" y="32" class="t" text-anchor="middle">چشمک‌زن ساده: GPIO → مقاومت → LED</text>
+
+  <rect x="60" y="90" width="200" height="130" rx="8" class="box"/>
+  <text x="160" y="140" class="s" text-anchor="middle" font-weight="700">میکروکنترلر</text>
+  <text x="160" y="175" class="m" text-anchor="middle">GPIO (خروجی)</text>
+
+  <path d="M260 155 L350 155" class="line"/>
+  <polygon points="357,155 343,148 343,162" fill="#1565c0"/>
+  <rect x="370" y="141" width="120" height="28" class="line" fill="#ffffff"/>
+  <text x="430" y="133" class="s" text-anchor="middle">R (220Ω–1kΩ)</text>
+
+  <path d="M490 155 L590 155" class="line"/>
+  <circle cx="590" cy="155" r="5" fill="#1565c0"/>
+  <path d="M590 155 L590 190" class="line"/>
+  <polygon points="590,235 568,195 612,195" class="led"/>
+  <line x1="566" y1="237" x2="614" y2="237" stroke="#ef6c00" stroke-width="3"/>
+  <path d="M590 237 L590 252" class="line"/>
+  <line x1="566" y1="254" x2="614" y2="254" class="gnd" stroke-width="3"/>
+  <line x1="576" y1="263" x2="604" y2="263" class="gnd" stroke-width="3"/>
+  <line x1="586" y1="272" x2="594" y2="272" class="gnd" stroke-width="3"/>
+  <path d="M628 195 L645 182" class="ray"/>
+  <path d="M632 212 L652 206" class="ray"/>
+  <text x="622" y="230" class="s">LED</text>
+
+  <text x="700" y="120" class="s">500ms روشن</text>
+  <text x="700" y="150" class="s">500ms خاموش</text>
+  <text x="700" y="185" class="s">R جریان LED را</text>
+  <text x="700" y="213" class="s">به حد مجاز می‌رساند</text>
+  <text x="430" y="72" class="s" text-anchor="middle">با تغییر مقدار تأخیر در کد، فرکانس چشمک تغییر می‌کند</text>
+</svg>
