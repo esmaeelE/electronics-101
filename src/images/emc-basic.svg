@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .fix { stroke: #2e7d32; stroke-width: 2.5; fill: #e8f5e9; }
+    .fg { stroke: #2e7d32; stroke-width: 2.5; fill: none; }
+    .line { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .arr { fill: #1565c0; }
+    .arrg { fill: #2e7d32; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">مسیر تداخل EMI و راه‌های کاهش</text>
+
+  <rect x="40" y="70" width="220" height="80" rx="8" class="box"/>
+  <text x="150" y="105" class="s" text-anchor="middle" font-weight="700">منبع تداخل</text>
+  <text x="150" y="132" class="s" text-anchor="middle">سوئیچینگ، موتور، کلاک</text>
+
+  <path d="M265 110 L325 110" class="line"/>
+  <polygon points="332,110 318,103 318,117" class="arr"/>
+
+  <rect x="338" y="70" width="244" height="80" rx="8" class="box"/>
+  <text x="460" y="105" class="s" text-anchor="middle" font-weight="700">مسیر تداخل (کوپلینگ)</text>
+  <text x="460" y="132" class="s" text-anchor="middle">سیم، زمین مشترک، تشعشع</text>
+
+  <path d="M587 110 L647 110" class="line"/>
+  <polygon points="654,110 640,103 640,117" class="arr"/>
+
+  <rect x="660" y="70" width="220" height="80" rx="8" class="box"/>
+  <text x="770" y="105" class="s" text-anchor="middle" font-weight="700">گیرنده / قربانی</text>
+  <text x="770" y="132" class="s" text-anchor="middle">سنسور، MCU، لینک داده</text>
+
+  <path d="M460 158 L460 195" class="fg" stroke-dasharray="6 4"/>
+  <polygon points="460,202 453,188 467,188" class="arrg"/>
+
+  <rect x="60" y="215" width="240" height="70" rx="8" class="fix"/>
+  <text x="180" y="245" class="s" text-anchor="middle" font-weight="700">فیلتر ورودی</text>
+  <text x="180" y="270" class="s" text-anchor="middle">خازن بای‌پس، فیلتر EMI</text>
+
+  <rect x="340" y="215" width="240" height="70" rx="8" class="fix"/>
+  <text x="460" y="245" class="s" text-anchor="middle" font-weight="700">شیلدینگ</text>
+  <text x="460" y="270" class="s" text-anchor="middle">کابل شیلددار و بدنه</text>
+
+  <rect x="620" y="215" width="260" height="70" rx="8" class="fix"/>
+  <text x="750" y="245" class="s" text-anchor="middle" font-weight="700">مسیر بازگشت جریان</text>
+  <text x="750" y="270" class="s" text-anchor="middle">زمین کوتاه و تمیز</text>
+
+  <text x="460" y="305" class="s" text-anchor="middle">قطع یکی از سه رکن (منبع، مسیر، گیرنده) تداخل را کاهش می‌دهد.</text>
+</svg>

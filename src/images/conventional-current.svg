@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .m { font-size: 22px; fill: #1565c0; font-weight: 700; font-family: monospace; }
+    .line { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .comp { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .arr { fill: #1565c0; }
+    .arre { fill: #6b7280; }
+    .e { stroke: #6b7280; stroke-width: 2.5; stroke-dasharray: 7 5; fill: none; }
+  </style>
+  <text x="430" y="34" class="t" text-anchor="middle">جریان قراردادی در برابر حرکت الکترون‌ها</text>
+
+  <path d="M140 90 L700 90" class="line"/>
+  <path d="M700 90 L700 130" class="line"/>
+  <rect x="686" y="130" width="28" height="60" class="comp"/>
+  <path d="M700 190 L700 230" class="line"/>
+  <path d="M700 230 L140 230" class="line"/>
+  <path d="M140 230 L140 182" class="line"/>
+  <path d="M140 140 L140 90" class="line"/>
+
+  <line x1="116" y1="142" x2="164" y2="142" stroke="#1565c0" stroke-width="3.5"/>
+  <line x1="127" y1="153" x2="153" y2="153" stroke="#1565c0" stroke-width="3.5"/>
+  <line x1="116" y1="170" x2="164" y2="170" stroke="#1565c0" stroke-width="3.5"/>
+  <line x1="127" y1="181" x2="153" y2="181" stroke="#1565c0" stroke-width="3.5"/>
+  <text x="105" y="140" class="m" text-anchor="end">+</text>
+  <text x="105" y="186" class="m" text-anchor="end">−</text>
+  <text x="185" y="167" class="s">باتری</text>
+  <text x="718" y="167" class="s">R (بار)</text>
+
+  <path d="M400 90 L455 90" class="line"/>
+  <polygon points="462,90 448,83 448,97" class="arr"/>
+  <path d="M140 128 L140 105" class="line"/>
+  <polygon points="140,98 133,112 147,112" class="arr"/>
+  <path d="M700 105 L700 122" class="line"/>
+  <polygon points="700,128 693,114 707,114" class="arr"/>
+  <path d="M455 230 L400 230" class="line"/>
+  <polygon points="393,230 407,223 407,237" class="arr"/>
+
+  <path d="M300 255 L360 255" class="e"/>
+  <polygon points="367,255 353,248 353,262" class="arre"/>
+  <text x="300" y="282" class="s">الکترون‌ها در جهت مخالف</text>
+
+  <text x="430" y="65" class="s" text-anchor="middle">جریان قراردادی: از پایهٔ + خارج، به پایهٔ − برمی‌گردد</text>
+</svg>

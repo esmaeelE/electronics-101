@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .m { font-size: 16px; fill: #1565c0; font-weight: 700; font-family: monospace; }
+    .line { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .comp { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .gnd { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="440" y="32" class="t" text-anchor="middle">دکمه با پول‌آپ و دیباونس RC</text>
+
+  <text x="200" y="60" class="m" text-anchor="middle">VCC</text>
+  <path d="M200 70 L200 85" class="line"/>
+  <rect x="186" y="85" width="28" height="55" class="comp"/>
+  <text x="240" y="112" class="s">R (10kΩ pull-up)</text>
+  <path d="M200 140 L200 155" class="line"/>
+  <circle cx="200" cy="155" r="5" fill="#1565c0"/>
+
+  <path d="M200 155 L445 155" class="line"/>
+  <polygon points="445,155 431,148 431,162" fill="#1565c0"/>
+
+  <path d="M200 155 L200 175" class="line"/>
+  <line x1="178" y1="178" x2="222" y2="178" stroke="#1565c0" stroke-width="3"/>
+  <line x1="178" y1="192" x2="222" y2="192" stroke="#1565c0" stroke-width="3"/>
+  <text x="240" y="190" class="s">C (اختیاری)</text>
+  <path d="M200 192 L200 212" class="line"/>
+  <circle cx="200" cy="220" r="5" fill="#1565c0"/>
+  <line x1="200" y1="220" x2="255" y2="248" stroke="#1565c0" stroke-width="3"/>
+  <circle cx="200" cy="258" r="5" fill="#1565c0"/>
+  <path d="M200 258 L200 275" class="line"/>
+  <line x1="176" y1="277" x2="224" y2="277" class="gnd" stroke-width="3"/>
+  <line x1="186" y1="286" x2="214" y2="286" class="gnd" stroke-width="3"/>
+  <line x1="196" y1="295" x2="204" y2="295" class="gnd" stroke-width="3"/>
+  <text x="265" y="240" class="s">دکمه (فشردن = اتصال به GND)</text>
+
+  <rect x="460" y="110" width="210" height="110" rx="8" class="box"/>
+  <text x="565" y="152" class="s" text-anchor="middle" font-weight="700">میکروکنترلر</text>
+  <text x="565" y="185" class="m" text-anchor="middle">GPIO (ورودی)</text>
+
+  <text x="700" y="130" class="s">فشردن یک‌باره، چند رویداد می‌دهد</text>
+  <text x="700" y="160" class="s">دیباونس نرم‌افزاری: صبرکردن</text>
+  <text x="700" y="190" class="s">در حد 10–20ms و خواندن دوباره</text>
+</svg>

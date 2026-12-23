@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .box { stroke: #1565c0; stroke-width: 2; fill: #ffffff; }
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .curve { stroke: #1565c0; stroke-width: 3; fill: none; }
+    .guide { stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+    .dot { fill: #1565c0; }
+  </style>
+  <text x="460" y="34" class="t" text-anchor="middle">سه نوع تحلیل پرکاربرد شبیه‌سازی</text>
+
+  <rect x="30" y="60" width="270" height="215" class="box"/>
+  <text x="165" y="90" class="s" text-anchor="middle" font-weight="700">DC Operating Point</text>
+  <path d="M70 235 L70 120" class="axis"/>
+  <path d="M70 235 L275 235" class="axis"/>
+  <path d="M85 125 L265 230" class="curve"/>
+  <circle cx="175" cy="177" r="6" class="dot"/>
+  <text x="188" y="172" class="s">نقطهٔ کار Q</text>
+  <text x="70" y="265" class="s">ولتاژ/جریان بایاس</text>
+
+  <rect x="330" y="60" width="270" height="215" class="box"/>
+  <text x="465" y="90" class="s" text-anchor="middle" font-weight="700">Transient</text>
+  <path d="M370 235 L370 120" class="axis"/>
+  <path d="M370 235 L575 235" class="axis"/>
+  <path d="M370 185 Q395 125 420 185 T470 185 T520 185 T570 185" class="curve"/>
+  <text x="370" y="265" class="s">رفتار در زمان (شارژ، PWM)</text>
+
+  <rect x="630" y="60" width="270" height="215" class="box"/>
+  <text x="765" y="90" class="s" text-anchor="middle" font-weight="700">AC Sweep</text>
+  <path d="M670 235 L670 120" class="axis"/>
+  <path d="M670 235 L875 235" class="axis"/>
+  <path d="M675 150 L760 150 C790 150 800 175 815 200 L865 232" class="curve"/>
+  <path d="M790 130 L790 235" class="guide"/>
+  <text x="795" y="145" class="s">fc</text>
+  <text x="630" y="265" class="s">پاسخ فرکانسی (Bode)</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 15px; fill: #374151; }
+    .m { font-size: 16px; fill: #1565c0; font-weight: 700; font-family: monospace; }
+    .line { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+    .comp { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .box { stroke: #1565c0; stroke-width: 2.5; fill: #e3f2fd; }
+    .gnd { stroke: #1565c0; stroke-width: 2.5; fill: none; }
+  </style>
+  <text x="410" y="32" class="t" text-anchor="middle">سنسور آنالوگ متصل به ورودی ADC</text>
+
+  <text x="250" y="62" class="m" text-anchor="middle">VCC</text>
+  <path d="M250 72 L250 85" class="line"/>
+  <rect x="236" y="85" width="28" height="55" class="comp"/>
+  <text x="285" y="118" class="s">مقاومت سری (R)</text>
+  <path d="M250 140 L250 155" class="line"/>
+  <circle cx="250" cy="155" r="5" fill="#1565c0"/>
+
+  <path d="M250 155 L470 185" class="line"/>
+  <polygon points="470,185 456,178 456,192" fill="#1565c0"/>
+
+  <path d="M250 155 L250 175" class="line"/>
+  <rect x="232" y="175" width="36" height="55" rx="17" class="comp"/>
+  <text x="290" y="208" class="s">سنسور (NTC / LDR)</text>
+  <path d="M250 230 L250 250" class="line"/>
+  <line x1="226" y1="252" x2="274" y2="252" class="gnd" stroke-width="3"/>
+  <line x1="236" y1="261" x2="264" y2="261" class="gnd" stroke-width="3"/>
+  <line x1="246" y1="270" x2="254" y2="270" class="gnd" stroke-width="3"/>
+
+  <rect x="480" y="120" width="220" height="130" rx="8" class="box"/>
+  <text x="590" y="170" class="s" text-anchor="middle" font-weight="700">میکروکنترلر</text>
+  <text x="590" y="200" class="m" text-anchor="middle">ADC</text>
+  <text x="590" y="230" class="s" text-anchor="middle">خواندن مقدار خام</text>
+
+  <text x="725" y="150" class="s">1. تبدیل به ولتاژ</text>
+  <text x="725" y="180" class="s">2. نگاشت به واحد</text>
+  <text x="725" y="210" class="s">3. نمایش/تصمیم</text>
+</svg>

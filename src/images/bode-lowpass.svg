@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 18px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .curve { stroke: #1565c0; stroke-width: 4; fill: none; }
+    .guide { stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+  </style>
+  <text x="380" y="34" class="t" text-anchor="middle">پاسخ فرکانسی فیلتر RC پایین‌گذر</text>
+  <path d="M90 45 L90 250" class="axis"/>
+  <path d="M90 250 L700 250" class="axis"/>
+  <text x="60" y="55" class="s">dB</text>
+  <text x="690" y="272" class="s">f (فرکانس)</text>
+  <text x="100" y="130" class="s">0 dB</text>
+  <path d="M90 135 L300 135 C335 135 345 155 360 180 L415 240 L560 248 L700 250" class="curve"/>
+  <path d="M330 120 L330 250" class="guide"/>
+  <path d="M90 165 L330 165" class="guide"/>
+  <text x="336" y="268" class="s">fc</text>
+  <text x="342" y="160" class="s">−3 dB</text>
+  <text x="480" y="200" class="s">افت 20 dB به ازای هر دکاد</text>
+</svg>

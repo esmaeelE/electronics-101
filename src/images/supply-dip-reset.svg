@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="Vazirmatn, Arial, sans-serif">
+  <style>
+    .t { font-size: 19px; fill: #1f2937; font-weight: 700; }
+    .s { font-size: 14px; fill: #374151; }
+    .axis { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .trace { stroke: #1565c0; stroke-width: 3; fill: none; }
+    .trace2 { stroke: #c62828; stroke-width: 3; fill: none; }
+    .guide { stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+  </style>
+  <text x="430" y="32" class="t" text-anchor="middle">افت لحظهٔ تغذیه و ریست ناخواسته (اسکوپ‌شات)</text>
+
+  <path d="M90 55 L90 180" class="axis"/>
+  <path d="M90 180 L830 180" class="axis"/>
+  <text x="72" y="68" class="s">VCC</text>
+  <text x="838" y="176" class="s">t</text>
+  <path d="M90 95 L360 95 L385 152 L405 108 L425 158 L445 104 L470 152 L495 112 L520 158 L545 102 L575 95 L830 95" class="trace"/>
+  <text x="660" y="135" class="s">افت و نویز هنگام کلیدزنی رله</text>
+
+  <path d="M360 62 L360 345" class="guide"/>
+  <path d="M575 62 L575 345" class="guide"/>
+
+  <path d="M90 245 L90 345" class="axis"/>
+  <path d="M90 345 L830 345" class="axis"/>
+  <text x="60" y="258" class="s">RST</text>
+  <text x="838" y="341" class="s">t</text>
+  <path d="M90 335 L420 335 L420 275 L525 275 L525 335 L830 335" class="trace2"/>
+  <text x="660" y="305" class="s">پالس ریست ناخواسته</text>
+</svg>
