@@ -9,11 +9,9 @@ src = "src"
 build-dir = "book"
 
 [output.html]
-site-url = "/electronics-101/"
 default-theme = "light"
 preferred-dark-theme = "ayu"
 additional-css = ["src/style.css"]
-no-section-label = false
 
 [output.html.fold]
 enable = true
