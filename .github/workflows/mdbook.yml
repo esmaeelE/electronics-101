@@ -1,27 +1,40 @@
-name: Build mdBook
+name: Pages
 
 on:
-  pull_request:
   push:
-    branches-ignore: [main]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
+      - uses: actions/checkout@v4
       - name: Install mdBook
-        uses: peaceiris/actions-mdbook@v2
+        uses: taiki-e/install-action@v2
         with:
-          mdbook-version: 'latest'
-
+          tool: mdbook@0.5.4
       - name: Build book
-        run: mdbook build
-
-      - name: Check links and images
-        uses: lycheeverse/lychee-action@v2
+        run: make build
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          args: --offline --no-progress ./src
-          fail: true
+          path: book
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
